@@ -364,6 +364,8 @@ META = {
                      'Forewords, the preface, and essays on The Power of Desire: A Brief History of Scientific & Technological Innovation — by Xue Lan (Tsinghua), Yan Yan (SAIF Partners), and Sun Xiaochun (UCAS).', 'Articles & Forewords | Javvin Company'),
         'serial': ('serial-power-of-desire.html', 'The Power of Desire — Read the Book Online | Javvin Company',
                    'Read The Power of Desire online, section by section: the complete serialization index — preface, opening, all 24 chapters, conclusion, and appendix.', 'The Power of Desire — Serialization Index | Javvin Company'),
+        'handbook-serial': ('serial-network-protocols-handbook.html', 'Network Protocols Handbook — Read the Book Online | Javvin Company',
+                   'Read Network Protocols Handbook online, chapter by chapter: the complete serialization index — preface, all 8 parts, 29 chapters.', 'Network Protocols Handbook — Serialization Index | Javvin Company'),
         'about': ('about.html', 'About Javvin Company — AI-Native Publisher in San Francisco',
                   'Javvin Company is an AI-native publisher based in San Francisco, specializing in books and posters on technological innovation. AI supports every stage of its work.', 'Javvin Company — About'),
         'for-authors': ('for-authors.html', 'Publish with Javvin — For Authors | Javvin Company',
@@ -400,6 +402,7 @@ KEYWORDS = {
         'posters': 'Network Protocols Map, network protocols poster, TCP/IP poster, OSI model, digital poster PDF, printable wall chart, Javvin',
         'articles': 'Xue Lan, Yan Yan, Sun Xiaochun, foreword, book review, The Power of Desire, history of innovation, Javvin Company',
         'serial': 'The Power of Desire serialization, read The Power of Desire online, Jielin Dong, history of innovation, book serialization',
+        'handbook-serial': 'Network Protocols Handbook serialization, read Network Protocols Handbook online, Jielin Dong, network protocols, DNS, TCP, BGP, book serialization',
         'about': 'Javvin Company, AI-native publisher, independent publisher, San Francisco publisher, Jielin Dong, books on technological innovation',
         'for-authors': 'For Authors, publish with Javvin, book proposal, submit a book proposal, Javvin Company, nonfiction publisher, technology books, professional handbooks, science books, innovation books, biographies, memoirs, author submissions, manuscript proposal, independent publisher, San Francisco publisher',
         'affiliates': 'Javvin affiliate, affiliate program, earn commission, recommend books, Network Protocols Map, digital poster, ebook affiliate, Javvin Company',
@@ -639,6 +642,78 @@ def serial_section(lang):
     return ('<section class="block" id="serial">\n<details class="foreword" open>\n<summary><span>%s</span></summary>\n<div>\n<p>%s</p>\n%s\n</div>\n</details>\n</section>'
             % (title, intro, serial_index_html(lang)))
 
+# --- Network Protocols Handbook serialization (2026-11-28) ---
+# English-only. handbook-units.json mirrors serial-units.json (part, chapter,
+# slug, en title, published, href) plus 'kind' and 'words'. The preface is
+# already live as articles-handbook-preface.html and leads the index. Nothing
+# is linked to an article page until she says so: unpublished rows render as
+# plain "Coming soon" titles. The index renders in two places, like the
+# Power of Desire hub: the standalone hub page and the serial section on the
+# handbook detail page. Handbook units never appear in the Articles list.
+HANDBOOK_UNITS = _json.loads((ROOT / 'handbook-units.json').read_text())
+
+HANDBOOK_JSONLD = {'@context': 'https://schema.org', '@type': 'CollectionPage',
+    'name': 'Network Protocols Handbook — Serialization Index',
+    'inLanguage': 'en',
+    'about': {'@type': 'Book',
+              'name': 'Network Protocols Handbook',
+              'author': {'@type': 'Person', 'name': 'Jielin Dong'}}}
+
+def handbook_unit_list(units):
+    rows = []
+    for u in units:
+        if u['published']:
+            rows.append('<div class="toc-row"><span><a href="%s">%s</a></span><span>Published</span></div>'
+                        % (u['href'], u['en']))
+        else:
+            rows.append('<div class="toc-row"><span>%s</span><span>Coming soon</span></div>' % u['en'])
+    return '\n'.join(rows)
+
+def handbook_index_html():
+    parts = []
+    for u in HANDBOOK_UNITS:
+        if not parts or parts[-1]['id'] != u['part']:
+            parts.append({'id': u['part'], 'en': u['part_en'], 'chapters': [], 'units': []})
+        p = parts[-1]
+        if not u['chapter']:
+            p['units'].append(u)
+        else:
+            if not p['chapters'] or p['chapters'][-1]['id'] != u['chapter']:
+                p['chapters'].append({'id': u['chapter'], 'en': u['chapter_en'], 'units': []})
+            p['chapters'][-1]['units'].append(u)
+    out = []
+    for p in parts:
+        out.append('<div class="serial-part" id="serial-%s">\n<h3>%s</h3>' % (p['id'], p['en']))
+        out.append(handbook_unit_list(p['units']))
+        for c in p['chapters']:
+            out.append('<h4 id="serial-%s">%s</h4>' % (c['id'], c['en']))
+            out.append(handbook_unit_list(c['units']))
+        out.append('</div>')
+    return '\n'.join(out)
+
+def handbook_bottom_buy():
+    # Same two buttons as the handbook preface article: eBook $24.95 (Payhip)
+    # + paperback $49.99 (Amazon). No Kindle link (her 2026-11-10 decision).
+    return ('<section class="block buy-bottom" id="buy-bottom">\n<div class="book-info">\n'
+            '<p class="book-price">$24.95</p>\n'
+            '<div class="prod-actions"><a class="buy-btn" href="https://payhip.com/b/rG6sm" rel="noopener" target="_blank"><span>Buy the eBook · $24.95</span></a>'
+            '<a class="buy-btn" href="https://www.amazon.com/dp/1602670323" rel="noopener" target="_blank"><span>Buy the Paperback · $49.99</span></a></div>\n'
+            '</div>\n</section>')
+
+def handbook_serial_hub_page():
+    title = 'Network Protocols Handbook — Serialization Index'
+    intro = ('Network Protocols Handbook (Fifth Edition), serialized section by section. '
+             'Published installments are linked; the rest follow daily, one a day in chapter order.')
+    return ('<section class="block" id="serial-hub">\n<h1>%s</h1>\n<p>%s</p>\n%s\n</section>\n%s'
+            % (title, intro, handbook_index_html(), handbook_bottom_buy()))
+
+def handbook_serial_section():
+    title = 'Read the Book Online'
+    intro = ('The whole book, serialized section by section. Published installments are linked; '
+             'new ones appear daily, one a day in chapter order.')
+    return ('<section class="block" id="serial">\n<details class="foreword" open>\n<summary><span>%s</span></summary>\n<div>\n<p>%s</p>\n%s\n</div>\n</details>\n</section>'
+            % (title, intro, handbook_index_html()))
+
 def toc_href(lang, t):
     if lang == 'en':
         if t.startswith('Preface'): return 'articles-preface.html'
@@ -707,7 +782,7 @@ def article_jsonld(lang, art, fname):
                       ({'@type': 'Person', 'name': ('李政道' if lang == 'zh' else 'Tsung-Dao Lee')}
                        if slug == 'tsung-dao-lee-at-100' else
                        {'@type': 'Book',
-                        'name': ('Network Protocols Handbook' if slug == 'handbook-preface' else
+                        'name': ('Network Protocols Handbook' if slug.startswith('handbook-') else
                                  ('欲望的力量：人类科技创新简史' if lang == 'zh'
                                   else 'The Power of Desire: A Brief History of Scientific & Technological Innovation'))}))}
 
@@ -1010,6 +1085,7 @@ def build(lang, out_dir):
         'posters': section(get_page('posters.html', zh), 'posters') + '\n' + footer(home),
         'articles': articles_index(lang) + '\n' + footer(home),
         'serial': serial_hub_page(lang) + '\n' + footer(home),
+        'handbook-serial': handbook_serial_hub_page() + '\n' + footer(home),
         'about': section(get_page('about.html', zh), 'about') + '\n' + license_block(lang) + '\n' + returns + '\n' + footer(home),
         'for-authors': for_authors_body(lang) + '\n' + footer(home),
         'affiliates': affiliates_body(lang) + '\n' + footer(home),
@@ -1017,12 +1093,18 @@ def build(lang, out_dir):
     if lang == 'en':
         bodies = {k: v.replace('"assets/', '"../assets/') for k, v in bodies.items()}
     for name, (fname, title, desc, ogt) in META[lang].items():
-        jld = SERIAL_JSONLD[lang] if name == 'serial' else None
+        jld = SERIAL_JSONLD[lang] if name == 'serial' else (HANDBOOK_JSONLD if name == 'handbook-serial' else None)
         hd = head(lang, name, fname, title, desc, ogt, keywords=KEYWORDS[lang][name], jsonld_override=jld)
         body_attr = ' class="en"' if lang == 'en' else ''
         html = ('<!DOCTYPE html>\n<html lang="%s">\n%s\n<body%s>\n%s\n%s\n</body>\n</html>\n'
                 % ('en' if lang == 'en' else 'zh-CN', hd, body_attr,
                    header(lang, name, fname), bodies[name]))
+        if name == 'handbook-serial':
+            # English-only (same as the handbook detail page): point the
+            # language switch at the Chinese Articles list and drop the zh alternate.
+            html = html.replace('<a href="/zh/%s">中文</a>' % fname,
+                                '<a href="/zh/articles.html">中文</a>')
+            html = html.replace('<link href="https://javvin.ai/zh/%s" hreflang="zh" rel="alternate"/>' % fname, '')
         out_dir.mkdir(parents=True, exist_ok=True)
         (out_dir / fname).write_text(html)
         print('wrote', out_dir / fname, len(html))
@@ -1048,12 +1130,12 @@ def build(lang, out_dir):
         html = ('<!DOCTYPE html>\n<html lang="%s">\n%s\n<body%s>\n%s\n%s\n</body>\n</html>\n'
                 % ('en' if lang == 'en' else 'zh-CN', hd, body_attr,
                    header(lang, 'article', fname), body))
-        if slug == 'handbook-preface':
+        if slug.startswith('handbook-'):
             # English-only book (same as the handbook detail page): point the
             # language switch at the Chinese Articles list and drop the zh alternate.
-            html = html.replace('<a href="/zh/articles-handbook-preface.html">中文</a>',
+            html = html.replace('<a href="/zh/%s">中文</a>' % fname,
                                 '<a href="/zh/articles.html">中文</a>')
-            html = html.replace('<link href="https://javvin.ai/zh/articles-handbook-preface.html" hreflang="zh" rel="alternate"/>', '')
+            html = html.replace('<link href="https://javvin.ai/zh/%s" hreflang="zh" rel="alternate"/>' % fname, '')
         (out_dir / fname).write_text(html)
         print('wrote', out_dir / fname, len(html))
 
@@ -1109,7 +1191,7 @@ def build_handbook_page():
         '<p>Dr. Jielin Dong’s networking experience includes work at Cisco Systems, Lucent Technologies, and Network Associates. She also served as a professor of the history of science and technology.</p>\n'
         '</div></div>\n</section>')
     back = '<p class="back-link"><a href="books.html">← Back to Books</a></p>'
-    body = frag + author_html + back + footer(en_home)
+    body = frag + handbook_serial_section() + author_html + back + footer(en_home)
     desc = 'Network Protocols Handbook, Fifth Edition follows a request from a device to a cloud service or an AI data center and back, and explains the protocols at each step: Ethernet, Wi-Fi, IP, routing, and DNS; TCP, QUIC, and HTTP; encryption and identity; container and cloud networks.'
     jsonld = {'@context': 'https://schema.org', '@type': 'Book',
         'name': 'Network Protocols Handbook',
