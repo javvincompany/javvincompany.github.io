@@ -483,6 +483,10 @@ ARTICLES = {
          'Jielin Dong',
          'Neanderthals and Homo sapiens: after leaving Africa, Homo sapiens met Neanderthals and Denisovans, and tools, language, and storytelling changed how humans lived — from The Power of Desire, Chapter 1.',
          'Jielin Dong', 'Neanderthals and Homo sapiens, The Power of Desire, Jielin Dong, history of innovation, Neanderthals, Denisovans, early human technology, composite tools'),
+        ('power-of-desire-migration-traced-in-genes', 'Ancient Human Migration Genetics: Migration Traced in Genes',
+         'Jielin Dong',
+         'Ancient human migration genetics: mitochondrial Eve and Y-chromosomal Adam trace Homo sapiens leaving Africa for the world — The Power of Desire, Chapter 1.',
+         'Jielin Dong', 'ancient human migration genetics, The Power of Desire, Jielin Dong, history of innovation, human migration, mitochondrial Eve, Y-chromosomal Adam'),
     ],
     'zh': [
         ('tsung-dao-lee-at-100', '李政道百年：求索科学，跨域起舞',
@@ -545,6 +549,10 @@ ARTICLES = {
          '董洁林',
          '尼安德特人与智人：走出非洲后，智人与尼安德特人、丹尼索瓦人相遇并交流基因，石器、复合工具、语言与讲故事的能力逐步发展；表1-1列出早期技术的部分证据——《欲望的力量》第 1 章。',
          '董洁林', '尼安德特人与智人, 欲望的力量, 董洁林, 科技创新史, 尼安德特人, 丹尼索瓦人, 早期人类技术, 复合工具'),
+        ('power-of-desire-migration-traced-in-genes', '基因迁徙线索：基因留下的迁徙线索',
+         '董洁林',
+         '基因迁徙线索：化石、工具与基因共同留下迁徙的线索；智人约六万至七万年前走出非洲，屡败屡迁的人群最终遍布世界——《欲望的力量》第 1 章。',
+         '董洁林', '基因迁徙线索, 欲望的力量, 董洁林, 科技创新史, 人类迁徙, 线粒体夏娃, Y染色体亚当'),
     ],
 }
 
