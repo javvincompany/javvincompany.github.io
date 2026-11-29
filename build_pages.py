@@ -490,6 +490,10 @@ ARTICLES = {
          'Jielin Dong',
          'Ancient human migration genetics: mitochondrial Eve and Y-chromosomal Adam trace Homo sapiens leaving Africa for the world — The Power of Desire, Chapter 1.',
          'Jielin Dong', 'ancient human migration genetics, The Power of Desire, Jielin Dong, history of innovation, human migration, mitochondrial Eve, Y-chromosomal Adam'),
+        ('power-of-desire-homo-sapiens-reach-what-is-now-china', 'Ancient East Asian Ancestry: Homo sapiens Reach What Is Now China',
+         'Jielin Dong',
+         'Ancient East Asian ancestry: Tianyuan Man forty thousand years ago, haplogroups C and O, and the varied ancestry behind the Han Chinese — The Power of Desire, Chapter 1.',
+         'Jielin Dong', 'ancient East Asian ancestry, The Power of Desire, Jielin Dong, history of innovation, Tianyuan Man, haplogroups, Han Chinese ancestry'),
     ],
     'zh': [
         ('tsung-dao-lee-at-100', '李政道百年：求索科学，跨域起舞',
@@ -556,6 +560,10 @@ ARTICLES = {
          '董洁林',
          '基因迁徙线索：化石、工具与基因共同留下迁徙的线索；智人约六万至七万年前走出非洲，屡败屡迁的人群最终遍布世界——《欲望的力量》第 1 章。',
          '董洁林', '基因迁徙线索, 欲望的力量, 董洁林, 科技创新史, 人类迁徙, 线粒体夏娃, Y染色体亚当'),
+        ('power-of-desire-homo-sapiens-reach-what-is-now-china', '东亚智人祖源：来到中国大地的智人',
+         '董洁林',
+         '东亚智人祖源：四万年前的田园洞人、广泛分布的 C 与 O 单倍群、汉族形成中的多重祖源与南北遗传渐变——《欲望的力量》第 1 章。',
+         '董洁林', '东亚智人祖源, 欲望的力量, 董洁林, 科技创新史, 田园洞人, 单倍群, 汉族祖源'),
     ],
 }
 

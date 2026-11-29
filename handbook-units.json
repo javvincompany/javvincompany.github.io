@@ -30,8 +30,8 @@
     "chapter_en": "Chapter 1 An AI Conversation Across the Network",
     "slug": "handbook-ch01-from-a-user-prompt-to-a-remote-service",
     "en": "From a User Prompt to a Remote Service",
-    "published": false,
-    "href": null,
+    "published": true,
+    "href": "articles-handbook-ch01-from-a-user-prompt-to-a-remote-service.html",
     "kind": "section",
     "words": 422
   },
