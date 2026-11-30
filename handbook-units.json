@@ -42,8 +42,8 @@
     "chapter_en": "Chapter 1 An AI Conversation Across the Network",
     "slug": "handbook-ch01-finding-the-service-with-dns",
     "en": "Finding the Service with DNS",
-    "published": false,
-    "href": null,
+    "published": true,
+    "href": "articles-handbook-ch01-finding-the-service-with-dns.html",
     "kind": "section",
     "words": 278
   },
