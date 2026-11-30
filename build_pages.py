@@ -494,6 +494,10 @@ ARTICLES = {
          'Jielin Dong',
          'Ancient East Asian ancestry: Tianyuan Man forty thousand years ago, haplogroups C and O, and the varied ancestry behind the Han Chinese — The Power of Desire, Chapter 1.',
          'Jielin Dong', 'ancient East Asian ancestry, The Power of Desire, Jielin Dong, history of innovation, Tianyuan Man, haplogroups, Han Chinese ancestry'),
+        ('power-of-desire-inventing-on-the-move', 'Inventing on the Move',
+         'Jielin Dong',
+         'Inventing on the move: bone needles, fire, shelters, and ornament reinvented for new worlds — The Power of Desire, Chapter 1.',
+         'Jielin Dong', 'inventing on the move, The Power of Desire, Jielin Dong, history of innovation, bone needles, fire-making, Paleolithic technology'),
     ],
     'zh': [
         ('tsung-dao-lee-at-100', '李政道百年：求索科学，跨域起舞',
@@ -564,6 +568,10 @@ ARTICLES = {
          '董洁林',
          '东亚智人祖源：四万年前的田园洞人、广泛分布的 C 与 O 单倍群、汉族形成中的多重祖源与南北遗传渐变——《欲望的力量》第 1 章。',
          '董洁林', '东亚智人祖源, 欲望的力量, 董洁林, 科技创新史, 田园洞人, 单倍群, 汉族祖源'),
+        ('power-of-desire-inventing-on-the-move', '边走边创',
+         '董洁林',
+         '边走边创：智人在走向世界的过程中，因地制宜地发明骨针、取火、居所与装饰；迁徙中的挫折一次次迫使人创造——《欲望的力量》第 1 章。',
+         '董洁林', '边走边创, 欲望的力量, 董洁林, 科技创新史, 骨针, 取火, 旧石器时代'),
     ],
 }
 
