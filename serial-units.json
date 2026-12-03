@@ -204,8 +204,21 @@
     "slug": "from-foraging-to-farming",
     "en": "From Foraging to Farming",
     "zh": "从觅食到农耕",
-    "published": false,
-    "href": null
+    "published": true,
+    "href": "articles-power-of-desire-from-foraging-to-farming.html"
+  },
+  {
+    "part": "part2",
+    "part_en": "II Necessities: Subsistence",
+    "part_zh": "II 必需篇 生存与温饱",
+    "chapter": "ch02",
+    "chapter_en": "Chapter 2 The Trap of the Agricultural Revolution",
+    "chapter_zh": "第2 章 农业革命的陷阱",
+    "slug": "from-foraging-to-farming-part-2",
+    "en": "From Foraging to Farming (continued)",
+    "zh": "从觅食到农耕（续）",
+    "published": true,
+    "href": "articles-power-of-desire-from-foraging-to-farming-part-2.html"
   },
   {
     "part": "part2",
