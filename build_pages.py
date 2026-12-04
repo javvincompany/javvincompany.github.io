@@ -506,6 +506,10 @@ ARTICLES = {
          'Jielin Dong',
          'Why people took up farming: farming was hard on the body and at the mercy of the weather — so why did people take it up? Risk, climate, and population hold the clues — The Power of Desire, Chapter 2.',
          'Jielin Dong', 'why people took up farming, The Power of Desire, Jielin Dong, history of innovation, Agricultural Revolution, risk, farming, subsistence'),
+        ('power-of-desire-shennong-was-more-likely-a-woman', 'Shennong Was More Likely a Woman',
+         'Jielin Dong',
+         'Legend credits the male culture hero Shennong with the origins of farming — but the first people to recognize plants, save seed, and try cultivation were more likely generations of women. Figurines and ancient DNA from Çatalhöyük add new clues.',
+         'Jielin Dong', 'Shennong, The Power of Desire, Jielin Dong, history of innovation, origins of agriculture, women and agriculture, Çatalhöyük, Neolithic Revolution, Agricultural Revolution, plant domestication'),
     ],
     'zh': [
         ('tsung-dao-lee-at-100', '李政道百年：求索科学，跨域起舞',
@@ -588,6 +592,10 @@ ARTICLES = {
          '董洁林',
          '为何走进农耕：农耕辛苦、损害健康、还要看天吃饭，人们为什么还要走进田地？风险、气候与人口给出了线索——《欲望的力量》第 2 章。',
          '董洁林', '为何走进农耕, 欲望的力量, 董洁林, 科技创新史, 农业革命, 风险, 农耕'),
+        ('power-of-desire-shennong-was-more-likely-a-woman', '“神农”更可能是女人',
+         '董洁林',
+         '传说把农业起源归于男性文化英雄神农，但最早辨认植物、留种试种的，很可能是一代代女人。恰塔霍裕克的女性塑像与古DNA研究，提供了新的线索。',
+         '董洁林', '神农, 欲望的力量, 董洁林, 科技创新史, 农业起源, 女性与农业, 恰塔霍裕克, 新石器革命, 农业革命, 植物驯化'),
     ],
 }
 

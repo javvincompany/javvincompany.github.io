@@ -66,8 +66,8 @@
     "chapter_en": "Chapter 1 An AI Conversation Across the Network",
     "slug": "handbook-ch01-sending-requests-and-streaming-responses",
     "en": "Sending Requests and Streaming Responses",
-    "published": false,
-    "href": null,
+    "published": true,
+    "href": "articles-handbook-ch01-sending-requests-and-streaming-responses.html",
     "kind": "section",
     "words": 355
   },
