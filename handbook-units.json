@@ -78,8 +78,8 @@
     "chapter_en": "Chapter 1 An AI Conversation Across the Network",
     "slug": "handbook-ch01-connecting-models-to-tools-and-data",
     "en": "Connecting Models to Tools and Data",
-    "published": false,
-    "href": null,
+    "published": true,
+    "href": "articles-handbook-ch01-connecting-models-to-tools-and-data.html",
     "kind": "section",
     "words": 294
   },

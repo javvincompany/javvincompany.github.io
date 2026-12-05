@@ -510,6 +510,10 @@ ARTICLES = {
          'Jielin Dong',
          'Legend credits the male culture hero Shennong with the origins of farming — but the first people to recognize plants, save seed, and try cultivation were more likely generations of women. Figurines and ancient DNA from Çatalhöyük add new clues.',
          'Jielin Dong', 'Shennong, The Power of Desire, Jielin Dong, history of innovation, origins of agriculture, women and agriculture, Çatalhöyük, Neolithic Revolution, Agricultural Revolution, plant domestication'),
+        ('power-of-desire-floods-and-the-origins-of-kingdoms', 'Flood Control: Floods and the Origins of Kingdoms',
+         'Jielin Dong',
+         'Flood control: floods could destroy fields — and make kingdoms. The Nile’s rise and fall and the legend of Yu the Great both tie flood control to political authority — from The Power of Desire, Chapter 2.',
+         'Jielin Dong', 'flood control, The Power of Desire, Jielin Dong, history of innovation, Agricultural Revolution, floods, Nile River, Yu the Great, Egypt, Dujiangyan'),
     ],
     'zh': [
         ('tsung-dao-lee-at-100', '李政道百年：求索科学，跨域起舞',
@@ -596,6 +600,10 @@ ARTICLES = {
          '董洁林',
          '传说把农业起源归于男性文化英雄神农，但最早辨认植物、留种试种的，很可能是一代代女人。恰塔霍裕克的女性塑像与古DNA研究，提供了新的线索。',
          '董洁林', '神农, 欲望的力量, 董洁林, 科技创新史, 农业起源, 女性与农业, 恰塔霍裕克, 新石器革命, 农业革命, 植物驯化'),
+        ('power-of-desire-floods-and-the-origins-of-kingdoms', '治水：王国起源和大洪水',
+         '董洁林',
+         '治水：洪水既能毁掉田地，也能造就王国。尼罗河的涨落与大禹治水的传说，都把治水与政治权威连在一起——《欲望的力量》第 2 章。',
+         '董洁林', '治水, 欲望的力量, 董洁林, 科技创新史, 农业革命, 大洪水, 尼罗河, 大禹, 埃及, 都江堰'),
     ],
 }
 
