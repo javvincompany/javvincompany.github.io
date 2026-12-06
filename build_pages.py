@@ -514,6 +514,10 @@ ARTICLES = {
          'Jielin Dong',
          'Flood control: floods could destroy fields — and make kingdoms. The Nile’s rise and fall and the legend of Yu the Great both tie flood control to political authority — from The Power of Desire, Chapter 2.',
          'Jielin Dong', 'flood control, The Power of Desire, Jielin Dong, history of innovation, Agricultural Revolution, floods, Nile River, Yu the Great, Egypt, Dujiangyan'),
+        ('power-of-desire-farming-tools-and-machinery', 'Farm Tools: Farming Tools and Machinery',
+         'Jielin Dong',
+         'Farm tools: from stone hoes and sickles to tractors and combine harvesters, how farm tools and water-lifting machines eased labor and raised efficiency — The Power of Desire, Chapter 2.',
+         'Jielin Dong', 'farm tools, The Power of Desire, Jielin Dong, history of innovation, Agricultural Revolution, plow, dragon-bone waterwheel, Archimedes screw, tractor, combine harvester'),
     ],
     'zh': [
         ('tsung-dao-lee-at-100', '李政道百年：求索科学，跨域起舞',
@@ -604,6 +608,10 @@ ARTICLES = {
          '董洁林',
          '治水：洪水既能毁掉田地，也能造就王国。尼罗河的涨落与大禹治水的传说，都把治水与政治权威连在一起——《欲望的力量》第 2 章。',
          '董洁林', '治水, 欲望的力量, 董洁林, 科技创新史, 农业革命, 大洪水, 尼罗河, 大禹, 埃及, 都江堰'),
+        ('power-of-desire-farming-tools-and-machinery', '农具：农耕工具和机械',
+         '董洁林',
+         '农具：从石锄、石镰到拖拉机与联合收割机，农具与提水机械如何减轻劳动、提高效率——《欲望的力量》第 2 章。',
+         '董洁林', '农具, 欲望的力量, 董洁林, 科技创新史, 农业革命, 犁, 龙骨水车, 阿基米德螺旋, 拖拉机, 联合收割机'),
     ],
 }
 

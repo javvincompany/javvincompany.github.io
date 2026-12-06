@@ -90,8 +90,8 @@
     "chapter_en": "Chapter 1 An AI Conversation Across the Network",
     "slug": "handbook-ch01-separating-network-delay-from-service-and-model-delay",
     "en": "Separating Network Delay from Service and Model Delay",
-    "published": false,
-    "href": null,
+    "published": true,
+    "href": "articles-handbook-ch01-separating-network-delay-from-service-and-model-delay.html",
     "kind": "section",
     "words": 452
   },
