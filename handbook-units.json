@@ -102,8 +102,8 @@
     "chapter_en": "Chapter 2 Layers Packets and Protocols",
     "slug": "handbook-ch02-why-networks-use-layers",
     "en": "Why Networks Use Layers",
-    "published": false,
-    "href": null,
+    "published": true,
+    "href": "articles-handbook-ch02-why-networks-use-layers.html",
     "kind": "section",
     "words": 307
   },

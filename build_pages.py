@@ -518,6 +518,10 @@ ARTICLES = {
          'Jielin Dong',
          'Farm tools: from stone hoes and sickles to tractors and combine harvesters, how farm tools and water-lifting machines eased labor and raised efficiency — The Power of Desire, Chapter 2.',
          'Jielin Dong', 'farm tools, The Power of Desire, Jielin Dong, history of innovation, Agricultural Revolution, plow, dragon-bone waterwheel, Archimedes screw, tractor, combine harvester'),
+        ('power-of-desire-getting-more-food-from-the-land', 'Food Production: Getting More Food from the Land',
+         'Jielin Dong',
+         'Food production: fertilizers, pest control, seed selection, and the exchange of species raised yields — and modern chemistry and genetic engineering raised new questions — The Power of Desire, Chapter 2.',
+         'Jielin Dong', 'food production, The Power of Desire, Jielin Dong, history of innovation, Agricultural Revolution, fertilizer, pest control, seed selection, Yuan Longping, genetically modified crops'),
     ],
     'zh': [
         ('tsung-dao-lee-at-100', '李政道百年：求索科学，跨域起舞',
@@ -612,6 +616,10 @@ ARTICLES = {
          '董洁林',
          '农具：从石锄、石镰到拖拉机与联合收割机，农具与提水机械如何减轻劳动、提高效率——《欲望的力量》第 2 章。',
          '董洁林', '农具, 欲望的力量, 董洁林, 科技创新史, 农业革命, 犁, 龙骨水车, 阿基米德螺旋, 拖拉机, 联合收割机'),
+        ('power-of-desire-getting-more-food-from-the-land', '粮食增产：向土地要更多粮食',
+         '董洁林',
+         '粮食增产：施肥、防治病虫害、选种育种与引种交流，如何让土地产出更多粮食；化肥、农药与转基因作物又带来了哪些讨论——《欲望的力量》第 2 章。',
+         '董洁林', '粮食增产, 欲望的力量, 董洁林, 科技创新史, 农业革命, 肥料, 病虫害防治, 选种育种, 袁隆平, 转基因作物'),
     ],
 }
 
