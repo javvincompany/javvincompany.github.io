@@ -114,8 +114,8 @@
     "chapter_en": "Chapter 2 Layers Packets and Protocols",
     "slug": "handbook-ch02-the-internet-protocol-stack-and-the-osi-reference-model",
     "en": "The Internet Protocol Stack and the OSI Reference Model",
-    "published": false,
-    "href": null,
+    "published": true,
+    "href": "articles-handbook-ch02-the-internet-protocol-stack-and-the-osi-reference-model.html",
     "kind": "section",
     "words": 327
   },

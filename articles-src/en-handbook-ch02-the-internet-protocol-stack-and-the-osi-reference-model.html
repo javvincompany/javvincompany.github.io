@@ -1,0 +1,27 @@
+<div>
+<h3>The Internet Protocol Stack and the OSI Reference Model</h3>
+<p class="article-deck">The Internet stack has four functional groups and the OSI model has seven layers — Table 2.1 maps one to the other, approximately, not exactly.</p>
+<p class="byline">Jielin Dong</p>
+<p>This book primarily uses four functional groups for Internet communication: application, transport, Internet, and link. The link group includes the physical means of carrying signals when those details matter. Other teaching models separate the physical layer and use five groups. The choice of diagram does not change the packets. RFC 1122 describes Internet host communication layers and provides historical architectural context; individual protocol specifications supply the detailed requirements. [7]</p>
+<p>The application group includes protocols such as HTTP and DNS. Transport services include TCP and UDP. QUIC supplies transport functions above UDP, illustrating why implementation placement and functional role need separate explanations. The Internet group centers on IP delivery across networks. Link technologies carry traffic between participants on a particular link.</p>
+<p>The OSI reference model uses seven layers: physical, data link, network, transport, session, presentation, and application. It remains useful for describing responsibilities and discussing faults. It is not a requirement that an Internet application implement seven distinct software modules, add seven headers, or negotiate seven independent sessions.</p>
+<p class="fig-caption">Table 2.1 Functional groups and approximate OSI correspondence</p>
+<table>
+<tr><th>
+            <b>Internet group</b>
+          </th><th>
+            <b>Typical responsibilities</b>
+          </th><th>
+            <b>OSI correspondence</b>
+          </th></tr>
+<tr><td>Application</td><td>Application messages and data representation</td><td>Application, presentation, session</td></tr>
+<tr><td>Transport</td><td>Communication services between endpoints</td><td>Transport</td></tr>
+<tr><td>Internet</td><td>IP addressing and packet delivery</td><td>Network</td></tr>
+<tr><td>Link</td><td>Local delivery and physical signaling</td><td>Data link and physical</td></tr>
+</table>
+<p>The approximate correspondence in Table 2.1 is a guide, not a claim that the architectures are identical. Internet applications and libraries often perform functions associated with OSI session and presentation layers, such as managing an application dialogue or encoding data. TLS should be explained by its role and actual placement in a particular stack rather than assigned an unquestionable OSI layer number.</p>
+<p>A practical description names the stack directly. “HTTP/2 over TLS over TCP over IP” tells the reader more than saying that the traffic uses layers four through seven. “HTTP/3 over QUIC over UDP over IP” identifies a different set of mechanisms with different connection behavior.</p>
+<p>Javvin’s Network Protocols Map is available separately as a visual reference to protocol families and their relationships across network layers. The poster includes historical technologies, while this edition focuses on current Internet, cloud, and AI systems. The book can be read independently of the poster.</p>
+<p class="pub-note">This article is from Chapter 2, Layers Packets and Protocols, of <em>Network Protocols Handbook</em> (fifth edition) — The Internet Protocol Stack and the OSI Reference Model. Previous: <a href="articles-handbook-ch02-why-networks-use-layers.html">Why Networks Use Layers</a>. Next: Encapsulation and Protocol Relationships (to follow).</p>
+<div class="prod-actions"><a class="buy-btn" href="https://payhip.com/b/rG6sm" rel="noopener" target="_blank"><span>Buy the eBook · $24.95</span></a><a class="buy-btn" href="https://www.amazon.com/dp/1602670323" rel="noopener" target="_blank"><span>Buy the Paperback · $49.99</span></a></div>
+</div>

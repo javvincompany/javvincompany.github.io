@@ -138,6 +138,10 @@ if '.book-price' not in EXTRA_CSS:
     EXTRA_CSS = EXTRA_CSS.replace('</style>',
         '  .book-price { font-size: 1.2rem; margin: 0.6rem 0 0.4rem; }\n'
         '  .buy-bottom { text-align: left; }\n</style>')
+if '.article-page table' not in EXTRA_CSS:
+    # first serial page with a data table (Handbook 2.2, Table 2.1, 2026-12-08)
+    EXTRA_CSS = EXTRA_CSS.replace('</style>',
+        '  .article-page table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.2rem; } .article-page th, .article-page td { text-align: left; padding: 0.6rem 0.75rem; border-bottom: 1px solid #e2dacc; line-height: 1.6; vertical-align: top; } .article-page th { letter-spacing: 0.04em; } </style>')
 
 import json as _json
 def toc_block(lang):
@@ -522,6 +526,10 @@ ARTICLES = {
          'Jielin Dong',
          'Food production: fertilizers, pest control, seed selection, and the exchange of species raised yields — and modern chemistry and genetic engineering raised new questions — The Power of Desire, Chapter 2.',
          'Jielin Dong', 'food production, The Power of Desire, Jielin Dong, history of innovation, Agricultural Revolution, fertilizer, pest control, seed selection, Yuan Longping, genetically modified crops'),
+        ('power-of-desire-pottery-porcelain-and-china', 'Pottery and Porcelain: Pottery, Porcelain, and China',
+         'Jielin Dong',
+         'Pottery and porcelain: from twenty-thousand-year-old sherds at Xianrendong Cave to glazed porcelain traded around the world — The Power of Desire, Chapter 3.',
+         'Jielin Dong', 'pottery and porcelain, The Power of Desire, Jielin Dong, pottery, porcelain, China, ceramics, kiln, glaze, history of innovation'),
     ],
     'zh': [
         ('tsung-dao-lee-at-100', '李政道百年：求索科学，跨域起舞',
@@ -620,6 +628,10 @@ ARTICLES = {
          '董洁林',
          '粮食增产：施肥、防治病虫害、选种育种与引种交流，如何让土地产出更多粮食；化肥、农药与转基因作物又带来了哪些讨论——《欲望的力量》第 2 章。',
          '董洁林', '粮食增产, 欲望的力量, 董洁林, 科技创新史, 农业革命, 肥料, 病虫害防治, 选种育种, 袁隆平, 转基因作物'),
+        ('power-of-desire-pottery-porcelain-and-china', '陶器瓷器：陶器、瓷器和China',
+         '董洁林',
+         '陶器瓷器：从两万年前仙人洞的陶片，到釉与高温烧成带来的瓷器，再到中国瓷器远销海外——《欲望的力量》第三章。',
+         '董洁林', '陶器瓷器, 欲望的力量, 董洁林, 陶器, 瓷器, China, 釉, 窑, 科技创新简史'),
     ],
 }
 
