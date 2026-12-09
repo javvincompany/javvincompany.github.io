@@ -530,6 +530,10 @@ ARTICLES = {
          'Jielin Dong',
          'Pottery and porcelain: from twenty-thousand-year-old sherds at Xianrendong Cave to glazed porcelain traded around the world — The Power of Desire, Chapter 3.',
          'Jielin Dong', 'pottery and porcelain, The Power of Desire, Jielin Dong, pottery, porcelain, China, ceramics, kiln, glaze, history of innovation'),
+        ('power-of-desire-the-great-divergence-between-grain-and-flour', 'Grain and Flour: The Great Divergence between Grain and Flour',
+         'Jielin Dong',
+         'Grain and flour: how pottery’s timing, pounding, milling, and steam-powered mills shaped two staple traditions — The Power of Desire, Chapter 3.',
+         'Jielin Dong', 'grain and flour, The Power of Desire, Jielin Dong, grain, flour, rice, wheat, milling, history of innovation'),
     ],
     'zh': [
         ('tsung-dao-lee-at-100', '李政道百年：求索科学，跨域起舞',
@@ -632,6 +636,10 @@ ARTICLES = {
          '董洁林',
          '陶器瓷器：从两万年前仙人洞的陶片，到釉与高温烧成带来的瓷器，再到中国瓷器远销海外——《欲望的力量》第三章。',
          '董洁林', '陶器瓷器, 欲望的力量, 董洁林, 陶器, 瓷器, China, 釉, 窑, 科技创新简史'),
+        ('power-of-desire-the-great-divergence-between-grain-and-flour', '粒食粉食：粒食和粉食大分流',
+         '董洁林',
+         '粒食粉食：从陶器出现的时间差，到舂米、磨面与蒸汽磨坊，看粒食与粉食两种主食传统怎样形成——《欲望的力量》第三章。',
+         '董洁林', '粒食粉食, 欲望的力量, 董洁林, 粒食, 粉食, 稻米, 面食, 磨面, 科技创新简史'),
     ],
 }
 
