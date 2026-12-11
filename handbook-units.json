@@ -138,8 +138,8 @@
     "chapter_en": "Chapter 2 Layers Packets and Protocols",
     "slug": "handbook-ch02-frames-packets-segments-datagrams-and-streams",
     "en": "Frames Packets Segments Datagrams and Streams",
-    "published": false,
-    "href": null,
+    "published": true,
+    "href": "articles-handbook-ch02-frames-packets-segments-datagrams-and-streams.html",
     "kind": "section",
     "words": 282
   },

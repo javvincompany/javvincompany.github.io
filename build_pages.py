@@ -534,6 +534,10 @@ ARTICLES = {
          'Jielin Dong',
          'Grain and flour: how pottery’s timing, pounding, milling, and steam-powered mills shaped two staple traditions — The Power of Desire, Chapter 3.',
          'Jielin Dong', 'grain and flour, The Power of Desire, Jielin Dong, grain, flour, rice, wheat, milling, history of innovation'),
+        ('power-of-desire-turning-decay-into-delicacies', 'Fermented Foods: Turning Decay into Delicacies',
+         'Jielin Dong',
+         'Fermented foods: salt, sauces, wine, and cheese — how people enlisted microbes to turn what spoils into delicacies — The Power of Desire, Chapter 3.',
+         'Jielin Dong', 'fermented foods, The Power of Desire, Jielin Dong, salt, salt monopoly, fermentation, soy sauce, cheese, history of innovation'),
     ],
     'zh': [
         ('tsung-dao-lee-at-100', '李政道百年：求索科学，跨域起舞',
@@ -640,6 +644,10 @@ ARTICLES = {
          '董洁林',
          '粒食粉食：从陶器出现的时间差，到舂米、磨面与蒸汽磨坊，看粒食与粉食两种主食传统怎样形成——《欲望的力量》第三章。',
          '董洁林', '粒食粉食, 欲望的力量, 董洁林, 粒食, 粉食, 稻米, 面食, 磨面, 科技创新简史'),
+        ('power-of-desire-turning-decay-into-delicacies', '发酵食品：化腐朽为神奇',
+         '董洁林',
+         '发酵食品：从盐铁官营与盐铁之争，到做酱、酿酒、制酪与窖藏，看人们怎样把容易坏掉的东西变成美味——《欲望的力量》第三章。',
+         '董洁林', '发酵食品, 欲望的力量, 董洁林, 食盐, 盐铁论, 发酵, 酿酒, 酱油, 奶酪, 科技创新简史'),
     ],
 }
 
