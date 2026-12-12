@@ -538,6 +538,10 @@ ARTICLES = {
          'Jielin Dong',
          'Fermented foods: salt, sauces, wine, and cheese — how people enlisted microbes to turn what spoils into delicacies — The Power of Desire, Chapter 3.',
          'Jielin Dong', 'fermented foods, The Power of Desire, Jielin Dong, salt, salt monopoly, fermentation, soy sauce, cheese, history of innovation'),
+        ('power-of-desire-innovation-in-every-kitchen', 'Kitchen Innovation: Innovation in Every Kitchen',
+         'Jielin Dong',
+         'Kitchen innovation: from 4,000-year-old noodle-like remains at Lajia to China’s staples and the road from scurvy to vitamin C — The Power of Desire, Chapter 3.',
+         'Jielin Dong', 'kitchen innovation, The Power of Desire, Jielin Dong, Lajia, noodles, staple foods, scurvy, vitamin C, history of innovation'),
     ],
     'zh': [
         ('tsung-dao-lee-at-100', '李政道百年：求索科学，跨域起舞',
@@ -648,6 +652,10 @@ ARTICLES = {
          '董洁林',
          '发酵食品：从盐铁官营与盐铁之争，到做酱、酿酒、制酪与窖藏，看人们怎样把容易坏掉的东西变成美味——《欲望的力量》第三章。',
          '董洁林', '发酵食品, 欲望的力量, 董洁林, 食盐, 盐铁论, 发酵, 酿酒, 酱油, 奶酪, 科技创新简史'),
+        ('power-of-desire-innovation-in-every-kitchen', '厨房创新：吃货的万众创新',
+         '董洁林',
+         '厨房创新：从青海喇家遗址四千年前的面条状遗存，到包子、饺子与各地主食，再到坏血病与维生素C的探索——《欲望的力量》第三章。',
+         '董洁林', '厨房创新, 欲望的力量, 董洁林, 喇家遗址, 面条, 主食, 坏血病, 维生素C, 科技创新简史'),
     ],
 }
 

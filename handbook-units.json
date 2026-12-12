@@ -150,8 +150,8 @@
     "chapter_en": "Chapter 2 Layers Packets and Protocols",
     "slug": "handbook-ch02-addresses-names-ports-and-endpoints",
     "en": "Addresses Names Ports and Endpoints",
-    "published": false,
-    "href": null,
+    "published": true,
+    "href": "articles-handbook-ch02-addresses-names-ports-and-endpoints.html",
     "kind": "section",
     "words": 301
   },
