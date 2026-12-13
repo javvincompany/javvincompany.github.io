@@ -542,6 +542,10 @@ ARTICLES = {
          'Jielin Dong',
          'Kitchen innovation: from 4,000-year-old noodle-like remains at Lajia to China’s staples and the road from scurvy to vitamin C — The Power of Desire, Chapter 3.',
          'Jielin Dong', 'kitchen innovation, The Power of Desire, Jielin Dong, Lajia, noodles, staple foods, scurvy, vitamin C, history of innovation'),
+        ('power-of-desire-silk-technology-travels-west', 'Silk Technology Spread West: Silk Technology Travels West',
+         'Jielin Dong',
+         'Silk technology spread west: from Zhang Qian and silk in Rome to silkworm eggs carried into Byzantium and Italy’s silk cities — The Power of Desire, Chapter 4.',
+         'Jielin Dong', 'silk technology spread west, The Power of Desire, Jielin Dong, Silk Road, Zhang Qian, sericulture, Justinian, Procopius, history of innovation'),
     ],
     'zh': [
         ('tsung-dao-lee-at-100', '李政道百年：求索科学，跨域起舞',
@@ -656,6 +660,10 @@ ARTICLES = {
          '董洁林',
          '厨房创新：从青海喇家遗址四千年前的面条状遗存，到包子、饺子与各地主食，再到坏血病与维生素C的探索——《欲望的力量》第三章。',
          '董洁林', '厨房创新, 欲望的力量, 董洁林, 喇家遗址, 面条, 主食, 坏血病, 维生素C, 科技创新简史'),
+        ('power-of-desire-silk-technology-travels-west', '丝绸西传：丝绸技术东学西渐',
+         '董洁林',
+         '丝绸西传：从张骞通西域、丝绸卖到罗马，到6世纪僧人带蚕卵进东罗马、意大利成为丝织中心——《欲望的力量》第四章。',
+         '董洁林', '丝绸西传, 欲望的力量, 董洁林, 丝绸之路, 张骞, 养蚕, 查士丁尼, 普罗柯比, 科技创新简史'),
     ],
 }
 

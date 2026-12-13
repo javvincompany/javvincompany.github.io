@@ -162,8 +162,8 @@
     "chapter_en": "Chapter 2 Layers Packets and Protocols",
     "slug": "handbook-ch02-standards-organizations-rfcs-and-protocol-evolution",
     "en": "Standards Organizations RFCs and Protocol Evolution",
-    "published": false,
-    "href": null,
+    "published": true,
+    "href": "articles-handbook-ch02-standards-organizations-rfcs-and-protocol-evolution.html",
     "kind": "section",
     "words": 294
   },
