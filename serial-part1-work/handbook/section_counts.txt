@@ -1,0 +1,248 @@
+sections: 215  chapters: 29
+chapter     section                                                    words img tbl para
+--- Chapter 1 An AI Conversation Across the Network  (intro words: 128, imgs: 0, tbls: 0)
+1           1.1 From a User Prompt to a Remote Service                   294   1   0    6
+1           1.2 Finding the Service with DNS                             278   0   0    5
+1           1.3 Establishing a Secure Connection                         288   0   0    5
+1           1.4 Sending Requests and Streaming Responses                 355   0   0    6
+1           1.5 Connecting Models to Tools and Data                      294   0   0    5
+1           1.6 Separating Network Delay from Service and Model Delay    452   1   0    9
+--- Chapter 2 Layers Packets and Protocols  (intro words: 110, imgs: 0, tbls: 0)
+2           2.1 Why Networks Use Layers                                  197   0   0    4
+2           2.2 The Internet Protocol Stack and the OSI Reference Mode   365   0   1    7
+2           2.3 Encapsulation and Protocol Relationships                 319   1   0    7
+2           2.4 Frames Packets Segments Datagrams and Streams            282   0   0    5
+2           2.5 Addresses Names Ports and Endpoints                      301   0   0    5
+2           2.6 Standards Organizations RFCs and Protocol Evolution      294   0   0    6
+--- Chapter 3 Performance Reliability and Scale  (intro words: 94, imgs: 0, tbls: 0)
+3           3.1 Bandwidth Throughput and Goodput                         269   0   0    5
+3           3.2 Latency Jitter and Tail Latency                          355   0   0    6
+3           3.3 Loss Reordering and Retransmission                       268   0   0    5
+3           3.4 Queues Buffers and Congestion                            313   0   0    6
+3           3.5 Connection Setup and Multiplexing                        362   0   0    7
+3           3.6 Timeouts Retries and Failure Boundaries                  575   0   0   11
+3           Questions for Review and Practice                            144   0   0    6
+3           References and Further Reading                               186   0   0   14
+--- Chapter 4 Ethernet and Switched Networks  (intro words: 102, imgs: 0, tbls: 0)
+4           4.1 Ethernet Frames and MAC Addresses                        395   0   1    7
+4           4.2 Switching and MAC Learning                               339   0   0    6
+4           4.3 Broadcast Domains and VLANs                              293   1   0    7
+4           4.4 VLAN Tagging and Trunks                                  281   0   0    5
+4           4.5 Loop Prevention and Link Aggregation                     366   0   0    7
+4           4.6 MTU Jumbo Frames and Practical Link Behavior             262   0   0    5
+4           4.7 Ethernet Media Speeds and Power over Ethernet            340   0   0    6
+--- Chapter 5 Wireless LANs and Access  (intro words: 105, imgs: 0, tbls: 0)
+5           5.1 The Wireless LAN Protocol Family                         267   0   0    5
+5           5.2 Channels Shared Airtime and Interference                 366   0   0    7
+5           5.3 Discovery Association and Authentication                 296   1   0    7
+5           5.4 Wireless Frames and Medium Access                        344   0   0    7
+5           5.5 Wireless Security and Enterprise Access                  329   0   0    7
+5           5.6 Roaming and Wireless Troubleshooting                     344   0   0    7
+--- Chapter 6 Access Networks and Wide Area Connectivity  (intro words: 85, imgs: 0, tbls: 0)
+6           6.1 Home Enterprise and Provider Network Boundaries          337   1   0    8
+6           6.2 Fiber Cable and Broadband Access                         446   0   0    8
+6           6.3 Cellular Data Networks and Mobility                      351   0   0    7
+6           6.4 Satellite Connectivity                                   292   0   0    6
+6           6.5 Private WANs Internet Transit and Peering                352   0   0    7
+6           6.6 Choosing Connectivity by Application Requirements        431   0   1    8
+6           Questions for Review and Practice                            206   0   0    8
+6           References and Further Reading                               308   0   0   19
+--- Chapter 7 IPv4 and IPv6  (intro words: 100, imgs: 0, tbls: 0)
+7           7.1 IP Addressing and Packet Delivery                        258   0   0    5
+7           7.2 IPv4 Headers Subnets and CIDR                            333   0   0    6
+7           7.3 Public Private and Special Purpose Addresses             350   0   1    7
+7           7.4 IPv6 Addresses and Packet Structure                      338   0   0    6
+7           7.5 Extension Headers Fragmentation and Path MTU             332   0   0    6
+7           7.6 Dual Stack and IPv4 to IPv6 Transition                   229   0   0    5
+--- Chapter 8 Local Discovery and Host Configuration  (intro words: 99, imgs: 0, tbls: 0)
+8           8.1 ARP and IPv4 Neighbor Resolution                         275   0   0    5
+8           8.2 IPv6 Neighbor Discovery                                  229   0   0    5
+8           8.3 Router Advertisements and SLAAC                          274   0   0    6
+8           8.4 DHCP for IPv4                                            284   0   0    6
+8           8.5 DHCPv6 and Address Configuration Choices                 345   0   1    7
+8           8.6 ICMP and ICMPv6                                          236   0   0    5
+8           8.7 NAT Port Translation and Address Sharing                 269   0   0    6
+--- Chapter 9 Routing Within and Between Networks  (intro words: 87, imgs: 0, tbls: 0)
+9           9.1 Forwarding Tables and Longest Prefix Matching            261   0   1    6
+9           9.2 Static Routing and Dynamic Routing                       221   0   0    5
+9           9.3 OSPF and IS-IS                                           275   0   0    6
+9           9.4 BGP and Internet Routing Policy                          271   1   0    7
+9           9.5 Route Selection Convergence and Multipath                348   0   0    7
+9           9.6 Routing Security and RPKI                                233   0   0    5
+9           9.7 Multicast Delivery and Group Membership                  191   0   0    5
+--- Chapter 10 DNS and Service Discovery  (intro words: 101, imgs: 0, tbls: 0)
+10          10.1 Names Zones and Resource Records                        337   0   1    7
+10          10.2 Recursive Resolution and Authoritative Servers          273   1   0    7
+10          10.3 Caching TTLs and Negative Answers                       294   0   0    6
+10          10.4 DNS over UDP and TCP                                    229   0   0    5
+10          10.5 DNSSEC and Encrypted DNS                                271   0   0    6
+10          10.6 Service Discovery and Service Binding                   272   0   0    6
+10          10.7 DNS Failures and Diagnostic Methods                     276   0   0    6
+--- Chapter 11 Time and Supporting Network Services  (intro words: 85, imgs: 0, tbls: 0)
+11          11.1 Why Distributed Systems Need Time                       259   0   0    6
+11          11.2 NTP and Secure Time Synchronization                     391   1   0    8
+11          11.3 Precision Time Protocol                                 274   0   0    6
+11          11.4 Certificates Logs and Clock Errors                      280   0   0    6
+11          11.5 Bootstrapping Network Services                          315   0   0    6
+11          Questions for Review and Practice                            296   0   0   12
+11          References and Further Reading                               580   0   0   44
+--- Chapter 12 UDP and TCP  (intro words: 107, imgs: 0, tbls: 0)
+12          12.1 Datagram and Byte Stream Services                       291   0   1    5
+12          12.2 UDP Headers and Application Responsibilities            293   0   0    5
+12          12.3 TCP Connection Establishment and Closure                285   0   0    5
+12          12.4 Sequence Numbers, Acknowledgments, and Recovery         270   0   0    5
+12          12.5 Flow Control and Congestion Control                     413   0   0    7
+12          12.6 TCP Options Connection State and Performance            301   0   0    5
+12          12.7 Choosing Between Datagram and Stream Communication      156   0   0    3
+--- Chapter 13 QUIC and Modern Transport  (intro words: 98, imgs: 0, tbls: 0)
+13          13.1 QUIC over UDP                                           150   0   0    3
+13          13.2 Connections Streams and Packet Structure                229   1   0    5
+13          13.3 Secure Connection Establishment                         205   0   0    4
+13          13.4 Loss Recovery and Congestion Control                    194   0   0    4
+13          13.5 Connection Migration and Resumption                     200   0   0    4
+13          13.6 QUIC Datagrams                                          151   0   0    3
+13          13.7 Deployment Visibility and Troubleshooting               215   0   0    4
+--- Chapter 14 HTTP and Web Communication  (intro words: 69, imgs: 0, tbls: 0)
+14          14.1 HTTP Semantics Methods and Status Codes                 217   0   0    4
+14          14.2 Headers, Representations, and Content Negotiation       193   0   0    4
+14          14.3 HTTP/1.1 Message Framing and Connections                198   0   0    4
+14          14.4 HTTP/2 Streams and Multiplexing                         195   0   0    4
+14          14.5 HTTP/3 over QUIC                                        150   0   1    4
+14          14.6 Caching Proxies CDNs and Load Balancers                 303   0   0    6
+14          14.7 Cookies Authentication and Browser Security Boundarie   213   0   0    4
+--- Chapter 15 APIs RPC and Streaming  (intro words: 88, imgs: 0, tbls: 0)
+15          15.1 Protocols API Styles and Serialization Formats          193   0   0    4
+15          15.2 HTTP APIs and REST Conventions                          207   0   0    4
+15          15.3 JSON-RPC 2.0                                            174   0   0    4
+15          15.4 gRPC and Protocol Buffers                               400   0   0    7
+15          15.5 Server Sent Events                                      258   0   0    5
+15          15.6 WebSocket and Bidirectional Messaging                   217   0   0    5
+15          15.7 Webhooks and Asynchronous Operations                    231   1   0    5
+15          15.8 Deadlines Cancellation Retries and Idempotency          341   0   1    6
+15          15.9 WebTransport and Independent Streams                    309   0   0    7
+--- Chapter 16 Messaging and Connected Devices  (intro words: 85, imgs: 0, tbls: 0)
+16          16.1 Queues Topics and Publish Subscribe Communication       183   0   0    4
+16          16.2 MQTT                                                    251   0   0    5
+16          16.3 AMQP                                                    178   0   0    4
+16          16.4 CoAP and Constrained Networks                           199   0   0    4
+16          16.5 Delivery Guarantees Ordering and Backpressure           254   0   0    5
+16          16.6 Device Identity and Secure Connectivity                 135   0   0    3
+--- Chapter 17 Real Time Voice and Video  (intro words: 88, imgs: 0, tbls: 0)
+17          17.1 Signaling and Media Transport                           134   0   0    3
+17          17.2 SIP and Session Description                             180   0   0    4
+17          17.3 RTP RTCP and Secure Media                               185   0   0    4
+17          17.4 NAT Traversal with STUN TURN and ICE                    246   1   0    5
+17          17.5 WebRTC                                                  189   0   0    4
+17          17.6 Voice and Video AI Applications                         251   0   0    5
+--- Chapter 18 Email File Access and Directory Services  (intro words: 83, imgs: 0, tbls: 0)
+18          18.1 SMTP and Email Delivery                                 209   0   0    4
+18          18.2 IMAP and Mailbox Access                                 185   0   0    4
+18          18.3 MIME and Message Structure                              179   0   0    4
+18          18.4 SPF DKIM and DMARC                                      261   0   1    5
+18          18.5 Secure File Transfer with SFTP and HTTPS                202   0   0    4
+18          18.6 SMB and NFS                                             254   0   0    5
+18          18.7 LDAP and Directory Access                               230   0   0    5
+18          Questions for Review and Practice                            506   0   0   18
+18          References and Further Reading                               795   0   0   66
+--- Chapter 19 TLS and Public Key Infrastructure  (intro words: 91, imgs: 0, tbls: 0)
+19          19.1 Confidentiality Integrity and Authentication            263   0   1    5
+19          19.2 TLS Handshakes and Protected Records                    217   0   0    4
+19          19.3 TLS 1.3                                                 364   0   0    6
+19          19.4 Certificates Trust Chains and Hostname Verification     302   0   0    6
+19          19.5 Mutual TLS                                              298   1   0    6
+19          19.6 Resumption Early Data and Replay Considerations         236   0   0    5
+19          19.7 Certificate Lifecycle and Operational Failures          244   0   0    5
+--- Chapter 20 Identity Authorization and Network Access  (intro words: 96, imgs: 0, tbls: 0)
+20          20.1 Identity Across Users Devices and Services              199   0   0    4
+20          20.2 OAuth 2.0 and OpenID Connect                            481   1   0    9
+20          20.3 Tokens Scopes and Delegated Access                      507   0   1    9
+20          20.4 IEEE 802.1X, EAP, and RADIUS                            264   0   0    5
+20          20.5 SSH and Secure Administration                           253   0   0    5
+20          20.6 Service Identity and Least Privilege                    367   0   0    7
+--- Chapter 21 VPNs Firewalls and Network Boundaries  (intro words: 94, imgs: 0, tbls: 0)
+21          21.1 Filtering Connection Tracking and Segmentation          256   0   1    5
+21          21.2 IPsec and IKEv2                                         273   0   0    5
+21          21.3 WireGuard                                               242   0   0    5
+21          21.4 Remote Access and Site to Site Connectivity             257   0   0    5
+21          21.5 Proxies and Application Gateways                        271   1   0    6
+21          21.6 Zero Trust Access ZTNA and SASE                         566   0   0   10
+21          21.7 DDoS Spoofing and Resource Exhaustion                   344   0   0    7
+21          Questions for Review and Practice                            404   0   0   15
+21          References and Further Reading                               507   0   0   38
+--- Chapter 22 Virtual Networks and Network Overlays  (intro words: 74, imgs: 0, tbls: 0)
+22          22.1 Virtual Switches and Virtual Network Interfaces         544   0   0    7
+22          22.2 Underlay and Overlay Networks                           422   1   0    7
+22          22.3 VXLAN and Geneve                                        523   0   1    8
+22          22.4 EVPN and BGP Control Planes                             413   0   0    6
+22          22.5 MPLS and Segment Routing                                419   0   0    6
+22          22.6 Tenant Isolation and Encapsulation Overhead             544   1   0    8
+--- Chapter 23 Cloud Services and Container Connectivity  (intro words: 58, imgs: 0, tbls: 0)
+23          23.1 Virtual Private Clouds Subnets and Gateways             542   0   1    8
+23          23.2 Public and Private Service Endpoints                    380   0   0    6
+23          23.3 Load Balancing Health Checks and Failover               624   0   1    9
+23          23.4 Container Networking, CNI, and eBPF                     743   0   1   11
+23          23.5 Kubernetes Services DNS and Ingress                     574   1   0    9
+23          23.6 Service Proxies Meshes and Application Gateways         403   0   0    6
+23          23.7 Hybrid Cloud and Communication Across Regions           425   0   0    6
+23          Questions for Review and Practice                            235   0   0   13
+23          References and Further Reading                               367   0   0   33
+--- Chapter 24 Delivering AI Applications over Networks  (intro words: 62, imgs: 0, tbls: 0)
+24          24.1 Model Service Requests and Responses                    427   0   0    6
+24          24.2 Streaming Output and Measuring Time to First Token      642   1   0   10
+24          24.3 Long Running Requests Cancellation and Recovery         489   0   1    7
+24          24.4 Retrieval Augmented Generation and Data Access          383   0   0    6
+24          24.5 Multimodal Inputs and Real Time Interaction             317   0   0    5
+24          24.6 Gateways Quotas and Admission Control                   331   0   0    5
+24          24.7 Diagnosing Network Queueing and Inference Delays        259   0   1    4
+--- Chapter 25 Tool and Agent Communication  (intro words: 64, imgs: 0, tbls: 0)
+25          25.1 Models Tools Agents and Communication Boundaries        281   1   0    5
+25          25.2 Model Context Protocol Concepts and Lifecycle           513   0   0    8
+25          25.3 Local and Remote MCP Transports                         569   0   1    8
+25          25.4 Agent2Agent Communication and Task Lifecycle            396   0   0    6
+25          25.5 Discovery Capabilities and Interoperability             307   0   1    5
+25          25.6 Identity Authorization and Delegation                   317   0   0    5
+25          25.7 Untrusted Tool Results and Application Security         435   0   0    8
+25          25.8 Versions Compatibility and Evolving Specifications      228   0   1    4
+--- Chapter 26 AI Training and Inference Infrastructure  (intro words: 71, imgs: 0, tbls: 0)
+26          26.1 Why Distributed AI Needs Fast Communication             228   0   0    4
+26          26.2 Data Parallelism Model Parallelism and Traffic Patter   451   0   1    8
+26          26.3 Collective Communication and the Role of NCCL           500   1   0    8
+26          26.4 RDMA Concepts and Memory Access                         379   0   0    6
+26          26.5 InfiniBand and RoCE                                     378   0   1    7
+26          26.6 Ethernet Fabrics ECN and Priority Flow Control          457   1   0    8
+26          26.7 Network Topology Oversubscription and Congestion        336   0   0    5
+26          26.8 Storage Traffic Checkpoints and Data Movement           345   0   0    6
+26          26.9 Distributed Inference and Communication Bottlenecks     382   0   0    6
+26          26.10 Distinguishing Device Interconnects from Cluster Net   476   0   1    7
+26          Questions for Review and Practice                            321   0   0   22
+26          References and Further Reading                               616   0   0   47
+--- Chapter 27 Seeing What the Network Is Doing  (intro words: 58, imgs: 0, tbls: 0)
+27          27.1 Capturing and Reading Packets                           396   1   0    7
+27          27.2 Wireshark and tcpdump                                   438   0   0   12
+27          27.3 Interface Counters Logs and Socket State                407   0   0   12
+27          27.4 SNMP IPFIX and Streaming Telemetry                      444   0   1    7
+27          27.5 NETCONF YANG RESTCONF and gNMI                          364   0   1    6
+27          27.6 Metrics, Traces, OpenTelemetry, and eBPF                615   1   0   10
+27          27.7 Observability When Traffic Is Encrypted                 370   0   0    6
+27          27.8 Capture Permissions and Sensitive Data                  168   0   0    3
+--- Chapter 28 Troubleshooting Across Protocol Layers  (intro words: 51, imgs: 0, tbls: 0)
+28          28.1 A Method for Testing Network Hypotheses                 401   1   1    7
+28          28.2 Link Addressing and Neighbor Problems                   325   0   0    5
+28          28.3 DNS and Routing Failures                                295   0   0    5
+28          28.4 MTU Problems and Intermittent Connections               300   0   0    5
+28          28.5 TLS and Certificate Failures                            356   0   0   11
+28          28.6 Slow Transfers and Congested Paths                      368   0   1   11
+28          28.7 Broken Streams and Unreliable Tool Calls                280   0   0    5
+28          28.8 Separating Network Failures from Application Failures   284   1   0    5
+--- Chapter 29 Using AI to Understand and Operate Networks  (intro words: 65, imgs: 0, tbls: 0)
+29          29.1 Explaining Packet Captures and Logs                     352   0   0    6
+29          29.2 Generating Diagnostic Queries and Scripts               368   0   1    6
+29          29.3 Correlating Symptoms Across Data Sources                297   0   0    5
+29          29.4 Checking AI Explanations Against Evidence               381   0   1    6
+29          29.5 Protecting Credentials and Captured Data                263   0   0    5
+29          29.6 Reviewing Configuration Changes and Automation          368   0   1    6
+29          29.7 A Worked Investigation from Symptom to Verified Cause   941   0   1   15
+29          Questions for Review and Practice                            275   0   0   20
+29          References and Further Reading                               429   0   0   39
+TOTAL section words: 69914 | TOTAL intro words: 2498
+saved section_counts.json

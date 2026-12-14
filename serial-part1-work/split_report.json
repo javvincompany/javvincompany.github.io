@@ -1,0 +1,30 @@
+{
+ "zh-p1": {
+  "file": "/home/hatch/workspace/website/articles-src/zh-power-of-desire-population-size-and-scientific-and-technological-innovation.html",
+  "paras": 9,
+  "figures": 3,
+  "chars": 1635,
+  "title": "人口与科技创新：人口规模与科技创新"
+ },
+ "zh-p2": {
+  "file": "/home/hatch/workspace/website/articles-src/zh-power-of-desire-population-size-and-scientific-and-technological-innovation-part-2.html",
+  "paras": 32,
+  "figures": 0,
+  "chars": 1261,
+  "title": "重大创新结构：人口规模与科技创新（续）"
+ },
+ "en-p1": {
+  "file": "/home/hatch/workspace/website/articles-src/en-power-of-desire-population-size-and-scientific-and-technological-innovation.html",
+  "paras": 9,
+  "figures": 3,
+  "chars": 5956,
+  "title": "Population Size and Technological Innovation"
+ },
+ "en-p2": {
+  "file": "/home/hatch/workspace/website/articles-src/en-power-of-desire-population-size-and-scientific-and-technological-innovation-part-2.html",
+  "paras": 33,
+  "figures": 0,
+  "chars": 4741,
+  "title": "Structure of Major Innovation"
+ }
+}

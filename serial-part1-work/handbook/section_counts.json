@@ -1,0 +1,2301 @@
+{
+ "rows": [
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 1 An AI Conversation Across the Network",
+   "section": "1.1 From a User Prompt to a Remote Service",
+   "href": "text/chunk05.xhtml#b03p0008",
+   "words": 294,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 1 An AI Conversation Across the Network",
+   "section": "1.2 Finding the Service with DNS",
+   "href": "text/chunk05.xhtml#b03p0016",
+   "words": 278,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 1 An AI Conversation Across the Network",
+   "section": "1.3 Establishing a Secure Connection",
+   "href": "text/chunk05.xhtml#b03p0022",
+   "words": 288,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 1 An AI Conversation Across the Network",
+   "section": "1.4 Sending Requests and Streaming Responses",
+   "href": "text/chunk05.xhtml#b03p0028",
+   "words": 355,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 1 An AI Conversation Across the Network",
+   "section": "1.5 Connecting Models to Tools and Data",
+   "href": "text/chunk05.xhtml#b03p0035",
+   "words": 294,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 1 An AI Conversation Across the Network",
+   "section": "1.6 Separating Network Delay from Service and Model Delay",
+   "href": "text/chunk05.xhtml#b03p0041",
+   "words": 452,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 9
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 2 Layers Packets and Protocols",
+   "section": "2.1 Why Networks Use Layers",
+   "href": "text/chunk06.xhtml#b03p0057",
+   "words": 197,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 2 Layers Packets and Protocols",
+   "section": "2.2 The Internet Protocol Stack and the OSI Reference Model",
+   "href": "text/chunk06.xhtml#b03p0062",
+   "words": 365,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 7
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 2 Layers Packets and Protocols",
+   "section": "2.3 Encapsulation and Protocol Relationships",
+   "href": "text/chunk06.xhtml#b03p0072",
+   "words": 319,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 2 Layers Packets and Protocols",
+   "section": "2.4 Frames Packets Segments Datagrams and Streams",
+   "href": "text/chunk06.xhtml#b03p0081",
+   "words": 282,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 2 Layers Packets and Protocols",
+   "section": "2.5 Addresses Names Ports and Endpoints",
+   "href": "text/chunk06.xhtml#b03p0087",
+   "words": 301,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 2 Layers Packets and Protocols",
+   "section": "2.6 Standards Organizations RFCs and Protocol Evolution",
+   "href": "text/chunk06.xhtml#b03p0093",
+   "words": 294,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 3 Performance Reliability and Scale",
+   "section": "3.1 Bandwidth Throughput and Goodput",
+   "href": "text/chunk07.xhtml#b03p0104",
+   "words": 269,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 3 Performance Reliability and Scale",
+   "section": "3.2 Latency Jitter and Tail Latency",
+   "href": "text/chunk07.xhtml#b03p0110",
+   "words": 355,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 3 Performance Reliability and Scale",
+   "section": "3.3 Loss Reordering and Retransmission",
+   "href": "text/chunk07.xhtml#b03p0117",
+   "words": 268,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 3 Performance Reliability and Scale",
+   "section": "3.4 Queues Buffers and Congestion",
+   "href": "text/chunk07.xhtml#b03p0123",
+   "words": 313,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 3 Performance Reliability and Scale",
+   "section": "3.5 Connection Setup and Multiplexing",
+   "href": "text/chunk07.xhtml#b03p0130",
+   "words": 362,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 3 Performance Reliability and Scale",
+   "section": "3.6 Timeouts Retries and Failure Boundaries",
+   "href": "text/chunk07.xhtml#b03p0138",
+   "words": 575,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 11
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 3 Performance Reliability and Scale",
+   "section": "Questions for Review and Practice",
+   "href": "text/chunk07.xhtml#b03p0152",
+   "words": 144,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part I Understanding Network Communication",
+   "chapter": "Chapter 3 Performance Reliability and Scale",
+   "section": "References and Further Reading",
+   "href": "text/chunk07.xhtml#b03p0160",
+   "words": 186,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 14
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 4 Ethernet and Switched Networks",
+   "section": "4.1 Ethernet Frames and MAC Addresses",
+   "href": "text/chunk09.xhtml#b04p0009",
+   "words": 395,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 7
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 4 Ethernet and Switched Networks",
+   "section": "4.2 Switching and MAC Learning",
+   "href": "text/chunk09.xhtml#b04p0020",
+   "words": 339,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 4 Ethernet and Switched Networks",
+   "section": "4.3 Broadcast Domains and VLANs",
+   "href": "text/chunk09.xhtml#b04p0027",
+   "words": 293,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 4 Ethernet and Switched Networks",
+   "section": "4.4 VLAN Tagging and Trunks",
+   "href": "text/chunk09.xhtml#b04p0036",
+   "words": 281,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 4 Ethernet and Switched Networks",
+   "section": "4.5 Loop Prevention and Link Aggregation",
+   "href": "text/chunk09.xhtml#b04p0042",
+   "words": 366,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 4 Ethernet and Switched Networks",
+   "section": "4.6 MTU Jumbo Frames and Practical Link Behavior",
+   "href": "text/chunk09.xhtml#b04p0051",
+   "words": 262,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 4 Ethernet and Switched Networks",
+   "section": "4.7 Ethernet Media Speeds and Power over Ethernet",
+   "href": "text/chunk09.xhtml#b04p0057",
+   "words": 340,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 5 Wireless LANs and Access",
+   "section": "5.1 The Wireless LAN Protocol Family",
+   "href": "text/chunk10.xhtml#b04p0069",
+   "words": 267,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 5 Wireless LANs and Access",
+   "section": "5.2 Channels Shared Airtime and Interference",
+   "href": "text/chunk10.xhtml#b04p0075",
+   "words": 366,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 5 Wireless LANs and Access",
+   "section": "5.3 Discovery Association and Authentication",
+   "href": "text/chunk10.xhtml#b04p0083",
+   "words": 296,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 5 Wireless LANs and Access",
+   "section": "5.4 Wireless Frames and Medium Access",
+   "href": "text/chunk10.xhtml#b04p0092",
+   "words": 344,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 5 Wireless LANs and Access",
+   "section": "5.5 Wireless Security and Enterprise Access",
+   "href": "text/chunk10.xhtml#b04p0100",
+   "words": 329,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 5 Wireless LANs and Access",
+   "section": "5.6 Roaming and Wireless Troubleshooting",
+   "href": "text/chunk10.xhtml#b04p0108",
+   "words": 344,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 6 Access Networks and Wide Area Connectivity",
+   "section": "6.1 Home Enterprise and Provider Network Boundaries",
+   "href": "text/chunk11.xhtml#b04p0121",
+   "words": 337,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 8
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 6 Access Networks and Wide Area Connectivity",
+   "section": "6.2 Fiber Cable and Broadband Access",
+   "href": "text/chunk11.xhtml#b04p0131",
+   "words": 446,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 8
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 6 Access Networks and Wide Area Connectivity",
+   "section": "6.3 Cellular Data Networks and Mobility",
+   "href": "text/chunk11.xhtml#b04p0141",
+   "words": 351,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 6 Access Networks and Wide Area Connectivity",
+   "section": "6.4 Satellite Connectivity",
+   "href": "text/chunk11.xhtml#b04p0149",
+   "words": 292,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 6 Access Networks and Wide Area Connectivity",
+   "section": "6.5 Private WANs Internet Transit and Peering",
+   "href": "text/chunk11.xhtml#b04p0156",
+   "words": 352,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 6 Access Networks and Wide Area Connectivity",
+   "section": "6.6 Choosing Connectivity by Application Requirements",
+   "href": "text/chunk11.xhtml#b04p0164",
+   "words": 431,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 8
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 6 Access Networks and Wide Area Connectivity",
+   "section": "Questions for Review and Practice",
+   "href": "text/chunk11.xhtml#b04p0177",
+   "words": 206,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 8
+  },
+  {
+   "part": "Part II Connecting Devices and Networks",
+   "chapter": "Chapter 6 Access Networks and Wide Area Connectivity",
+   "section": "References and Further Reading",
+   "href": "text/chunk11.xhtml#b04p0186",
+   "words": 308,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 19
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 7 IPv4 and IPv6",
+   "section": "7.1 IP Addressing and Packet Delivery",
+   "href": "text/chunk13.xhtml#b05p0009",
+   "words": 258,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 7 IPv4 and IPv6",
+   "section": "7.2 IPv4 Headers Subnets and CIDR",
+   "href": "text/chunk13.xhtml#b05p0015",
+   "words": 333,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 7 IPv4 and IPv6",
+   "section": "7.3 Public Private and Special Purpose Addresses",
+   "href": "text/chunk13.xhtml#b05p0022",
+   "words": 350,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 7
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 7 IPv4 and IPv6",
+   "section": "7.4 IPv6 Addresses and Packet Structure",
+   "href": "text/chunk13.xhtml#b05p0033",
+   "words": 338,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 7 IPv4 and IPv6",
+   "section": "7.5 Extension Headers Fragmentation and Path MTU",
+   "href": "text/chunk13.xhtml#b05p0040",
+   "words": 332,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 7 IPv4 and IPv6",
+   "section": "7.6 Dual Stack and IPv4 to IPv6 Transition",
+   "href": "text/chunk13.xhtml#b05p0048",
+   "words": 229,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 8 Local Discovery and Host Configuration",
+   "section": "8.1 ARP and IPv4 Neighbor Resolution",
+   "href": "text/chunk14.xhtml#b05p0058",
+   "words": 275,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 8 Local Discovery and Host Configuration",
+   "section": "8.2 IPv6 Neighbor Discovery",
+   "href": "text/chunk14.xhtml#b05p0064",
+   "words": 229,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 8 Local Discovery and Host Configuration",
+   "section": "8.3 Router Advertisements and SLAAC",
+   "href": "text/chunk14.xhtml#b05p0070",
+   "words": 274,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 8 Local Discovery and Host Configuration",
+   "section": "8.4 DHCP for IPv4",
+   "href": "text/chunk14.xhtml#b05p0077",
+   "words": 284,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 8 Local Discovery and Host Configuration",
+   "section": "8.5 DHCPv6 and Address Configuration Choices",
+   "href": "text/chunk14.xhtml#b05p0084",
+   "words": 345,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 7
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 8 Local Discovery and Host Configuration",
+   "section": "8.6 ICMP and ICMPv6",
+   "href": "text/chunk14.xhtml#b05p0096",
+   "words": 236,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 8 Local Discovery and Host Configuration",
+   "section": "8.7 NAT Port Translation and Address Sharing",
+   "href": "text/chunk14.xhtml#b05p0102",
+   "words": 269,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 9 Routing Within and Between Networks",
+   "section": "9.1 Forwarding Tables and Longest Prefix Matching",
+   "href": "text/chunk15.xhtml#b05p0113",
+   "words": 261,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 6
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 9 Routing Within and Between Networks",
+   "section": "9.2 Static Routing and Dynamic Routing",
+   "href": "text/chunk15.xhtml#b05p0123",
+   "words": 221,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 9 Routing Within and Between Networks",
+   "section": "9.3 OSPF and IS-IS",
+   "href": "text/chunk15.xhtml#b05p0129",
+   "words": 275,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 9 Routing Within and Between Networks",
+   "section": "9.4 BGP and Internet Routing Policy",
+   "href": "text/chunk15.xhtml#b05p0136",
+   "words": 271,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 9 Routing Within and Between Networks",
+   "section": "9.5 Route Selection Convergence and Multipath",
+   "href": "text/chunk15.xhtml#b05p0145",
+   "words": 348,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 9 Routing Within and Between Networks",
+   "section": "9.6 Routing Security and RPKI",
+   "href": "text/chunk15.xhtml#b05p0153",
+   "words": 233,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 9 Routing Within and Between Networks",
+   "section": "9.7 Multicast Delivery and Group Membership",
+   "href": "text/chunk15.xhtml#b05p0159",
+   "words": 191,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 10 DNS and Service Discovery",
+   "section": "10.1 Names Zones and Resource Records",
+   "href": "text/chunk16.xhtml#b05p0169",
+   "words": 337,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 7
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 10 DNS and Service Discovery",
+   "section": "10.2 Recursive Resolution and Authoritative Servers",
+   "href": "text/chunk16.xhtml#b05p0180",
+   "words": 273,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 10 DNS and Service Discovery",
+   "section": "10.3 Caching TTLs and Negative Answers",
+   "href": "text/chunk16.xhtml#b05p0189",
+   "words": 294,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 10 DNS and Service Discovery",
+   "section": "10.4 DNS over UDP and TCP",
+   "href": "text/chunk16.xhtml#b05p0197",
+   "words": 229,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 10 DNS and Service Discovery",
+   "section": "10.5 DNSSEC and Encrypted DNS",
+   "href": "text/chunk16.xhtml#b05p0203",
+   "words": 271,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 10 DNS and Service Discovery",
+   "section": "10.6 Service Discovery and Service Binding",
+   "href": "text/chunk16.xhtml#b05p0210",
+   "words": 272,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 10 DNS and Service Discovery",
+   "section": "10.7 DNS Failures and Diagnostic Methods",
+   "href": "text/chunk16.xhtml#b05p0217",
+   "words": 276,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 11 Time and Supporting Network Services",
+   "section": "11.1 Why Distributed Systems Need Time",
+   "href": "text/chunk17.xhtml#b05p0229",
+   "words": 259,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 11 Time and Supporting Network Services",
+   "section": "11.2 NTP and Secure Time Synchronization",
+   "href": "text/chunk17.xhtml#b05p0236",
+   "words": 391,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 8
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 11 Time and Supporting Network Services",
+   "section": "11.3 Precision Time Protocol",
+   "href": "text/chunk17.xhtml#b05p0246",
+   "words": 274,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 11 Time and Supporting Network Services",
+   "section": "11.4 Certificates Logs and Clock Errors",
+   "href": "text/chunk17.xhtml#b05p0253",
+   "words": 280,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 11 Time and Supporting Network Services",
+   "section": "11.5 Bootstrapping Network Services",
+   "href": "text/chunk17.xhtml#b05p0261",
+   "words": 315,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 11 Time and Supporting Network Services",
+   "section": "Questions for Review and Practice",
+   "href": "text/chunk17.xhtml#b05p0268",
+   "words": 296,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 12
+  },
+  {
+   "part": "Part III Addressing Routing and Internet Services",
+   "chapter": "Chapter 11 Time and Supporting Network Services",
+   "section": "References and Further Reading",
+   "href": "text/chunk17.xhtml#b05p0281",
+   "words": 580,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 44
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 12 UDP and TCP",
+   "section": "12.1 Datagram and Byte Stream Services",
+   "href": "text/chunk19.xhtml#b06p0009",
+   "words": 291,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 5
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 12 UDP and TCP",
+   "section": "12.2 UDP Headers and Application Responsibilities",
+   "href": "text/chunk19.xhtml#b06p0018",
+   "words": 293,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 12 UDP and TCP",
+   "section": "12.3 TCP Connection Establishment and Closure",
+   "href": "text/chunk19.xhtml#b06p0024",
+   "words": 285,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 12 UDP and TCP",
+   "section": "12.4 Sequence Numbers, Acknowledgments, and Recovery",
+   "href": "text/chunk19.xhtml#b06p0031",
+   "words": 270,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 12 UDP and TCP",
+   "section": "12.5 Flow Control and Congestion Control",
+   "href": "text/chunk19.xhtml#b06p0037",
+   "words": 413,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 12 UDP and TCP",
+   "section": "12.6 TCP Options Connection State and Performance",
+   "href": "text/chunk19.xhtml#b06p0045",
+   "words": 301,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 12 UDP and TCP",
+   "section": "12.7 Choosing Between Datagram and Stream Communication",
+   "href": "text/chunk19.xhtml#b06p0052",
+   "words": 156,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 3
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 13 QUIC and Modern Transport",
+   "section": "13.1 QUIC over UDP",
+   "href": "text/chunk20.xhtml#b06p0060",
+   "words": 150,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 3
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 13 QUIC and Modern Transport",
+   "section": "13.2 Connections Streams and Packet Structure",
+   "href": "text/chunk20.xhtml#b06p0064",
+   "words": 229,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 13 QUIC and Modern Transport",
+   "section": "13.3 Secure Connection Establishment",
+   "href": "text/chunk20.xhtml#b06p0071",
+   "words": 205,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 13 QUIC and Modern Transport",
+   "section": "13.4 Loss Recovery and Congestion Control",
+   "href": "text/chunk20.xhtml#b06p0076",
+   "words": 194,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 13 QUIC and Modern Transport",
+   "section": "13.5 Connection Migration and Resumption",
+   "href": "text/chunk20.xhtml#b06p0081",
+   "words": 200,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 13 QUIC and Modern Transport",
+   "section": "13.6 QUIC Datagrams",
+   "href": "text/chunk20.xhtml#b06p0086",
+   "words": 151,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 3
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 13 QUIC and Modern Transport",
+   "section": "13.7 Deployment Visibility and Troubleshooting",
+   "href": "text/chunk20.xhtml#b06p0090",
+   "words": 215,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 14 HTTP and Web Communication",
+   "section": "14.1 HTTP Semantics Methods and Status Codes",
+   "href": "text/chunk21.xhtml#b06p0100",
+   "words": 217,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 14 HTTP and Web Communication",
+   "section": "14.2 Headers, Representations, and Content Negotiation",
+   "href": "text/chunk21.xhtml#b06p0105",
+   "words": 193,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 14 HTTP and Web Communication",
+   "section": "14.3 HTTP/1.1 Message Framing and Connections",
+   "href": "text/chunk21.xhtml#b06p0110",
+   "words": 198,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 14 HTTP and Web Communication",
+   "section": "14.4 HTTP/2 Streams and Multiplexing",
+   "href": "text/chunk21.xhtml#b06p0115",
+   "words": 195,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 14 HTTP and Web Communication",
+   "section": "14.5 HTTP/3 over QUIC",
+   "href": "text/chunk21.xhtml#b06p0120",
+   "words": 150,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 14 HTTP and Web Communication",
+   "section": "14.6 Caching Proxies CDNs and Load Balancers",
+   "href": "text/chunk21.xhtml#b06p0128",
+   "words": 303,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 14 HTTP and Web Communication",
+   "section": "14.7 Cookies Authentication and Browser Security Boundaries",
+   "href": "text/chunk21.xhtml#b06p0136",
+   "words": 213,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 15 APIs RPC and Streaming",
+   "section": "15.1 Protocols API Styles and Serialization Formats",
+   "href": "text/chunk22.xhtml#b06p0145",
+   "words": 193,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 15 APIs RPC and Streaming",
+   "section": "15.2 HTTP APIs and REST Conventions",
+   "href": "text/chunk22.xhtml#b06p0150",
+   "words": 207,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 15 APIs RPC and Streaming",
+   "section": "15.3 JSON-RPC 2.0",
+   "href": "text/chunk22.xhtml#b06p0155",
+   "words": 174,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 15 APIs RPC and Streaming",
+   "section": "15.4 gRPC and Protocol Buffers",
+   "href": "text/chunk22.xhtml#b06p0160",
+   "words": 400,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 15 APIs RPC and Streaming",
+   "section": "15.5 Server Sent Events",
+   "href": "text/chunk22.xhtml#b06p0169",
+   "words": 258,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 15 APIs RPC and Streaming",
+   "section": "15.6 WebSocket and Bidirectional Messaging",
+   "href": "text/chunk22.xhtml#b06p0175",
+   "words": 217,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 15 APIs RPC and Streaming",
+   "section": "15.7 Webhooks and Asynchronous Operations",
+   "href": "text/chunk22.xhtml#b06p0181",
+   "words": 231,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 15 APIs RPC and Streaming",
+   "section": "15.8 Deadlines Cancellation Retries and Idempotency",
+   "href": "text/chunk22.xhtml#b06p0188",
+   "words": 341,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 6
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 15 APIs RPC and Streaming",
+   "section": "15.9 WebTransport and Independent Streams",
+   "href": "text/chunk22.xhtml#b06p0199",
+   "words": 309,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 16 Messaging and Connected Devices",
+   "section": "16.1 Queues Topics and Publish Subscribe Communication",
+   "href": "text/chunk23.xhtml#b06p0212",
+   "words": 183,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 16 Messaging and Connected Devices",
+   "section": "16.2 MQTT",
+   "href": "text/chunk23.xhtml#b06p0217",
+   "words": 251,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 16 Messaging and Connected Devices",
+   "section": "16.3 AMQP",
+   "href": "text/chunk23.xhtml#b06p0223",
+   "words": 178,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 16 Messaging and Connected Devices",
+   "section": "16.4 CoAP and Constrained Networks",
+   "href": "text/chunk23.xhtml#b06p0228",
+   "words": 199,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 16 Messaging and Connected Devices",
+   "section": "16.5 Delivery Guarantees Ordering and Backpressure",
+   "href": "text/chunk23.xhtml#b06p0233",
+   "words": 254,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 16 Messaging and Connected Devices",
+   "section": "16.6 Device Identity and Secure Connectivity",
+   "href": "text/chunk23.xhtml#b06p0240",
+   "words": 135,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 3
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 17 Real Time Voice and Video",
+   "section": "17.1 Signaling and Media Transport",
+   "href": "text/chunk24.xhtml#b06p0248",
+   "words": 134,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 3
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 17 Real Time Voice and Video",
+   "section": "17.2 SIP and Session Description",
+   "href": "text/chunk24.xhtml#b06p0252",
+   "words": 180,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 17 Real Time Voice and Video",
+   "section": "17.3 RTP RTCP and Secure Media",
+   "href": "text/chunk24.xhtml#b06p0257",
+   "words": 185,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 17 Real Time Voice and Video",
+   "section": "17.4 NAT Traversal with STUN TURN and ICE",
+   "href": "text/chunk24.xhtml#b06p0262",
+   "words": 246,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 17 Real Time Voice and Video",
+   "section": "17.5 WebRTC",
+   "href": "text/chunk24.xhtml#b06p0270",
+   "words": 189,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 17 Real Time Voice and Video",
+   "section": "17.6 Voice and Video AI Applications",
+   "href": "text/chunk24.xhtml#b06p0275",
+   "words": 251,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 18 Email File Access and Directory Services",
+   "section": "18.1 SMTP and Email Delivery",
+   "href": "text/chunk25.xhtml#b06p0285",
+   "words": 209,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 18 Email File Access and Directory Services",
+   "section": "18.2 IMAP and Mailbox Access",
+   "href": "text/chunk25.xhtml#b06p0290",
+   "words": 185,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 18 Email File Access and Directory Services",
+   "section": "18.3 MIME and Message Structure",
+   "href": "text/chunk25.xhtml#b06p0295",
+   "words": 179,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 18 Email File Access and Directory Services",
+   "section": "18.4 SPF DKIM and DMARC",
+   "href": "text/chunk25.xhtml#b06p0300",
+   "words": 261,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 5
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 18 Email File Access and Directory Services",
+   "section": "18.5 Secure File Transfer with SFTP and HTTPS",
+   "href": "text/chunk25.xhtml#b06p0309",
+   "words": 202,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 18 Email File Access and Directory Services",
+   "section": "18.6 SMB and NFS",
+   "href": "text/chunk25.xhtml#b06p0314",
+   "words": 254,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 18 Email File Access and Directory Services",
+   "section": "18.7 LDAP and Directory Access",
+   "href": "text/chunk25.xhtml#b06p0321",
+   "words": 230,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 18 Email File Access and Directory Services",
+   "section": "Questions for Review and Practice",
+   "href": "text/chunk25.xhtml#b06p0327",
+   "words": 506,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 18
+  },
+  {
+   "part": "Part IV Transport and Application Communication",
+   "chapter": "Chapter 18 Email File Access and Directory Services",
+   "section": "References and Further Reading",
+   "href": "text/chunk25.xhtml#b06p0346",
+   "words": 795,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 66
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 19 TLS and Public Key Infrastructure",
+   "section": "19.1 Confidentiality Integrity and Authentication",
+   "href": "text/chunk27.xhtml#b07p0009",
+   "words": 263,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 5
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 19 TLS and Public Key Infrastructure",
+   "section": "19.2 TLS Handshakes and Protected Records",
+   "href": "text/chunk27.xhtml#b07p0018",
+   "words": 217,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 19 TLS and Public Key Infrastructure",
+   "section": "19.3 TLS 1.3",
+   "href": "text/chunk27.xhtml#b07p0023",
+   "words": 364,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 19 TLS and Public Key Infrastructure",
+   "section": "19.4 Certificates Trust Chains and Hostname Verification",
+   "href": "text/chunk27.xhtml#b07p0031",
+   "words": 302,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 19 TLS and Public Key Infrastructure",
+   "section": "19.5 Mutual TLS",
+   "href": "text/chunk27.xhtml#b07p0038",
+   "words": 298,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 19 TLS and Public Key Infrastructure",
+   "section": "19.6 Resumption Early Data and Replay Considerations",
+   "href": "text/chunk27.xhtml#b07p0047",
+   "words": 236,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 19 TLS and Public Key Infrastructure",
+   "section": "19.7 Certificate Lifecycle and Operational Failures",
+   "href": "text/chunk27.xhtml#b07p0053",
+   "words": 244,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 20 Identity Authorization and Network Access",
+   "section": "20.1 Identity Across Users Devices and Services",
+   "href": "text/chunk28.xhtml#b07p0064",
+   "words": 199,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 20 Identity Authorization and Network Access",
+   "section": "20.2 OAuth 2.0 and OpenID Connect",
+   "href": "text/chunk28.xhtml#b07p0069",
+   "words": 481,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 9
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 20 Identity Authorization and Network Access",
+   "section": "20.3 Tokens Scopes and Delegated Access",
+   "href": "text/chunk28.xhtml#b07p0081",
+   "words": 507,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 9
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 20 Identity Authorization and Network Access",
+   "section": "20.4 IEEE 802.1X, EAP, and RADIUS",
+   "href": "text/chunk28.xhtml#b07p0095",
+   "words": 264,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 20 Identity Authorization and Network Access",
+   "section": "20.5 SSH and Secure Administration",
+   "href": "text/chunk28.xhtml#b07p0102",
+   "words": 253,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 20 Identity Authorization and Network Access",
+   "section": "20.6 Service Identity and Least Privilege",
+   "href": "text/chunk28.xhtml#b07p0108",
+   "words": 367,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 21 VPNs Firewalls and Network Boundaries",
+   "section": "21.1 Filtering Connection Tracking and Segmentation",
+   "href": "text/chunk29.xhtml#b07p0121",
+   "words": 256,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 5
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 21 VPNs Firewalls and Network Boundaries",
+   "section": "21.2 IPsec and IKEv2",
+   "href": "text/chunk29.xhtml#b07p0130",
+   "words": 273,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 21 VPNs Firewalls and Network Boundaries",
+   "section": "21.3 WireGuard",
+   "href": "text/chunk29.xhtml#b07p0137",
+   "words": 242,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 21 VPNs Firewalls and Network Boundaries",
+   "section": "21.4 Remote Access and Site to Site Connectivity",
+   "href": "text/chunk29.xhtml#b07p0143",
+   "words": 257,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 21 VPNs Firewalls and Network Boundaries",
+   "section": "21.5 Proxies and Application Gateways",
+   "href": "text/chunk29.xhtml#b07p0150",
+   "words": 271,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 21 VPNs Firewalls and Network Boundaries",
+   "section": "21.6 Zero Trust Access ZTNA and SASE",
+   "href": "text/chunk29.xhtml#b07p0158",
+   "words": 566,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 10
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 21 VPNs Firewalls and Network Boundaries",
+   "section": "21.7 DDoS Spoofing and Resource Exhaustion",
+   "href": "text/chunk29.xhtml#b07p0172",
+   "words": 344,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 21 VPNs Firewalls and Network Boundaries",
+   "section": "Questions for Review and Practice",
+   "href": "text/chunk29.xhtml#b07p0181",
+   "words": 404,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 15
+  },
+  {
+   "part": "Part V Security and Trust",
+   "chapter": "Chapter 21 VPNs Firewalls and Network Boundaries",
+   "section": "References and Further Reading",
+   "href": "text/chunk29.xhtml#b07p0197",
+   "words": 507,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 38
+  },
+  {
+   "part": "Part VI Cloud and Data Center Networks",
+   "chapter": "Chapter 22 Virtual Networks and Network Overlays",
+   "section": "22.1 Virtual Switches and Virtual Network Interfaces",
+   "href": "text/chunk31.xhtml#b08p0007",
+   "words": 544,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part VI Cloud and Data Center Networks",
+   "chapter": "Chapter 22 Virtual Networks and Network Overlays",
+   "section": "22.2 Underlay and Overlay Networks",
+   "href": "text/chunk31.xhtml#b08p0016",
+   "words": 422,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part VI Cloud and Data Center Networks",
+   "chapter": "Chapter 22 Virtual Networks and Network Overlays",
+   "section": "22.3 VXLAN and Geneve",
+   "href": "text/chunk31.xhtml#b08p0025",
+   "words": 523,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 8
+  },
+  {
+   "part": "Part VI Cloud and Data Center Networks",
+   "chapter": "Chapter 22 Virtual Networks and Network Overlays",
+   "section": "22.4 EVPN and BGP Control Planes",
+   "href": "text/chunk31.xhtml#b08p0037",
+   "words": 413,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part VI Cloud and Data Center Networks",
+   "chapter": "Chapter 22 Virtual Networks and Network Overlays",
+   "section": "22.5 MPLS and Segment Routing",
+   "href": "text/chunk31.xhtml#b08p0044",
+   "words": 419,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part VI Cloud and Data Center Networks",
+   "chapter": "Chapter 22 Virtual Networks and Network Overlays",
+   "section": "22.6 Tenant Isolation and Encapsulation Overhead",
+   "href": "text/chunk31.xhtml#b08p0052",
+   "words": 544,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 8
+  },
+  {
+   "part": "Part VI Cloud and Data Center Networks",
+   "chapter": "Chapter 23 Cloud Services and Container Connectivity",
+   "section": "23.1 Virtual Private Clouds Subnets and Gateways",
+   "href": "text/chunk32.xhtml#b08p0066",
+   "words": 542,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 8
+  },
+  {
+   "part": "Part VI Cloud and Data Center Networks",
+   "chapter": "Chapter 23 Cloud Services and Container Connectivity",
+   "section": "23.2 Public and Private Service Endpoints",
+   "href": "text/chunk32.xhtml#b08p0078",
+   "words": 380,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part VI Cloud and Data Center Networks",
+   "chapter": "Chapter 23 Cloud Services and Container Connectivity",
+   "section": "23.3 Load Balancing Health Checks and Failover",
+   "href": "text/chunk32.xhtml#b08p0085",
+   "words": 624,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 9
+  },
+  {
+   "part": "Part VI Cloud and Data Center Networks",
+   "chapter": "Chapter 23 Cloud Services and Container Connectivity",
+   "section": "23.4 Container Networking, CNI, and eBPF",
+   "href": "text/chunk32.xhtml#b08p0099",
+   "words": 743,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 11
+  },
+  {
+   "part": "Part VI Cloud and Data Center Networks",
+   "chapter": "Chapter 23 Cloud Services and Container Connectivity",
+   "section": "23.5 Kubernetes Services DNS and Ingress",
+   "href": "text/chunk32.xhtml#b08p0116",
+   "words": 574,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 9
+  },
+  {
+   "part": "Part VI Cloud and Data Center Networks",
+   "chapter": "Chapter 23 Cloud Services and Container Connectivity",
+   "section": "23.6 Service Proxies Meshes and Application Gateways",
+   "href": "text/chunk32.xhtml#b08p0128",
+   "words": 403,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part VI Cloud and Data Center Networks",
+   "chapter": "Chapter 23 Cloud Services and Container Connectivity",
+   "section": "23.7 Hybrid Cloud and Communication Across Regions",
+   "href": "text/chunk32.xhtml#b08p0135",
+   "words": 425,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part VI Cloud and Data Center Networks",
+   "chapter": "Chapter 23 Cloud Services and Container Connectivity",
+   "section": "Questions for Review and Practice",
+   "href": "text/chunk32.xhtml#b08p0143",
+   "words": 235,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 13
+  },
+  {
+   "part": "Part VI Cloud and Data Center Networks",
+   "chapter": "Chapter 23 Cloud Services and Container Connectivity",
+   "section": "References and Further Reading",
+   "href": "text/chunk32.xhtml#b08p0159",
+   "words": 367,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 33
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 24 Delivering AI Applications over Networks",
+   "section": "24.1 Model Service Requests and Responses",
+   "href": "text/chunk34.xhtml#b09p0007",
+   "words": 427,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 24 Delivering AI Applications over Networks",
+   "section": "24.2 Streaming Output and Measuring Time to First Token",
+   "href": "text/chunk34.xhtml#b09p0015",
+   "words": 642,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 10
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 24 Delivering AI Applications over Networks",
+   "section": "24.3 Long Running Requests Cancellation and Recovery",
+   "href": "text/chunk34.xhtml#b09p0029",
+   "words": 489,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 7
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 24 Delivering AI Applications over Networks",
+   "section": "24.4 Retrieval Augmented Generation and Data Access",
+   "href": "text/chunk34.xhtml#b09p0041",
+   "words": 383,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 24 Delivering AI Applications over Networks",
+   "section": "24.5 Multimodal Inputs and Real Time Interaction",
+   "href": "text/chunk34.xhtml#b09p0049",
+   "words": 317,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 24 Delivering AI Applications over Networks",
+   "section": "24.6 Gateways Quotas and Admission Control",
+   "href": "text/chunk34.xhtml#b09p0055",
+   "words": 331,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 24 Delivering AI Applications over Networks",
+   "section": "24.7 Diagnosing Network Queueing and Inference Delays",
+   "href": "text/chunk34.xhtml#b09p0062",
+   "words": 259,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 4
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 25 Tool and Agent Communication",
+   "section": "25.1 Models Tools Agents and Communication Boundaries",
+   "href": "text/chunk35.xhtml#b09p0073",
+   "words": 281,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 25 Tool and Agent Communication",
+   "section": "25.2 Model Context Protocol Concepts and Lifecycle",
+   "href": "text/chunk35.xhtml#b09p0080",
+   "words": 513,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 8
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 25 Tool and Agent Communication",
+   "section": "25.3 Local and Remote MCP Transports",
+   "href": "text/chunk35.xhtml#b09p0090",
+   "words": 569,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 8
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 25 Tool and Agent Communication",
+   "section": "25.4 Agent2Agent Communication and Task Lifecycle",
+   "href": "text/chunk35.xhtml#b09p0103",
+   "words": 396,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 25 Tool and Agent Communication",
+   "section": "25.5 Discovery Capabilities and Interoperability",
+   "href": "text/chunk35.xhtml#b09p0111",
+   "words": 307,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 5
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 25 Tool and Agent Communication",
+   "section": "25.6 Identity Authorization and Delegation",
+   "href": "text/chunk35.xhtml#b09p0120",
+   "words": 317,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 25 Tool and Agent Communication",
+   "section": "25.7 Untrusted Tool Results and Application Security",
+   "href": "text/chunk35.xhtml#b09p0127",
+   "words": 435,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 8
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 25 Tool and Agent Communication",
+   "section": "25.8 Versions Compatibility and Evolving Specifications",
+   "href": "text/chunk35.xhtml#b09p0137",
+   "words": 228,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 4
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 26 AI Training and Inference Infrastructure",
+   "section": "26.1 Why Distributed AI Needs Fast Communication",
+   "href": "text/chunk36.xhtml#b09p0148",
+   "words": 228,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 4
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 26 AI Training and Inference Infrastructure",
+   "section": "26.2 Data Parallelism Model Parallelism and Traffic Patterns",
+   "href": "text/chunk36.xhtml#b09p0153",
+   "words": 451,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 8
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 26 AI Training and Inference Infrastructure",
+   "section": "26.3 Collective Communication and the Role of NCCL",
+   "href": "text/chunk36.xhtml#b09p0166",
+   "words": 500,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 8
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 26 AI Training and Inference Infrastructure",
+   "section": "26.4 RDMA Concepts and Memory Access",
+   "href": "text/chunk36.xhtml#b09p0177",
+   "words": 379,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 26 AI Training and Inference Infrastructure",
+   "section": "26.5 InfiniBand and RoCE",
+   "href": "text/chunk36.xhtml#b09p0185",
+   "words": 378,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 7
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 26 AI Training and Inference Infrastructure",
+   "section": "26.6 Ethernet Fabrics ECN and Priority Flow Control",
+   "href": "text/chunk36.xhtml#b09p0196",
+   "words": 457,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 8
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 26 AI Training and Inference Infrastructure",
+   "section": "26.7 Network Topology Oversubscription and Congestion",
+   "href": "text/chunk36.xhtml#b09p0207",
+   "words": 336,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 26 AI Training and Inference Infrastructure",
+   "section": "26.8 Storage Traffic Checkpoints and Data Movement",
+   "href": "text/chunk36.xhtml#b09p0214",
+   "words": 345,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 26 AI Training and Inference Infrastructure",
+   "section": "26.9 Distributed Inference and Communication Bottlenecks",
+   "href": "text/chunk36.xhtml#b09p0222",
+   "words": 382,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 26 AI Training and Inference Infrastructure",
+   "section": "26.10 Distinguishing Device Interconnects from Cluster Networks",
+   "href": "text/chunk36.xhtml#b09p0230",
+   "words": 476,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 7
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 26 AI Training and Inference Infrastructure",
+   "section": "Questions for Review and Practice",
+   "href": "text/chunk36.xhtml#b09p0241",
+   "words": 321,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 22
+  },
+  {
+   "part": "Part VII Networking for AI Systems",
+   "chapter": "Chapter 26 AI Training and Inference Infrastructure",
+   "section": "References and Further Reading",
+   "href": "text/chunk36.xhtml#b09p0267",
+   "words": 616,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 47
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 27 Seeing What the Network Is Doing",
+   "section": "27.1 Capturing and Reading Packets",
+   "href": "text/chunk38.xhtml#b10p0007",
+   "words": 396,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 7
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 27 Seeing What the Network Is Doing",
+   "section": "27.2 Wireshark and tcpdump",
+   "href": "text/chunk38.xhtml#b10p0017",
+   "words": 438,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 12
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 27 Seeing What the Network Is Doing",
+   "section": "27.3 Interface Counters Logs and Socket State",
+   "href": "text/chunk38.xhtml#b10p0031",
+   "words": 407,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 12
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 27 Seeing What the Network Is Doing",
+   "section": "27.4 SNMP IPFIX and Streaming Telemetry",
+   "href": "text/chunk38.xhtml#b10p0044",
+   "words": 444,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 7
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 27 Seeing What the Network Is Doing",
+   "section": "27.5 NETCONF YANG RESTCONF and gNMI",
+   "href": "text/chunk38.xhtml#b10p0056",
+   "words": 364,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 6
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 27 Seeing What the Network Is Doing",
+   "section": "27.6 Metrics, Traces, OpenTelemetry, and eBPF",
+   "href": "text/chunk38.xhtml#b10p0067",
+   "words": 615,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 10
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 27 Seeing What the Network Is Doing",
+   "section": "27.7 Observability When Traffic Is Encrypted",
+   "href": "text/chunk38.xhtml#b10p0082",
+   "words": 370,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 27 Seeing What the Network Is Doing",
+   "section": "27.8 Capture Permissions and Sensitive Data",
+   "href": "text/chunk38.xhtml#b10p0089",
+   "words": 168,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 3
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 28 Troubleshooting Across Protocol Layers",
+   "section": "28.1 A Method for Testing Network Hypotheses",
+   "href": "text/chunk39.xhtml#b10p0096",
+   "words": 401,
+   "imgs": 1,
+   "tables": 1,
+   "paras": 7
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 28 Troubleshooting Across Protocol Layers",
+   "section": "28.2 Link Addressing and Neighbor Problems",
+   "href": "text/chunk39.xhtml#b10p0109",
+   "words": 325,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 28 Troubleshooting Across Protocol Layers",
+   "section": "28.3 DNS and Routing Failures",
+   "href": "text/chunk39.xhtml#b10p0116",
+   "words": 295,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 28 Troubleshooting Across Protocol Layers",
+   "section": "28.4 MTU Problems and Intermittent Connections",
+   "href": "text/chunk39.xhtml#b10p0123",
+   "words": 300,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 28 Troubleshooting Across Protocol Layers",
+   "section": "28.5 TLS and Certificate Failures",
+   "href": "text/chunk39.xhtml#b10p0130",
+   "words": 356,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 11
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 28 Troubleshooting Across Protocol Layers",
+   "section": "28.6 Slow Transfers and Congested Paths",
+   "href": "text/chunk39.xhtml#b10p0143",
+   "words": 368,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 11
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 28 Troubleshooting Across Protocol Layers",
+   "section": "28.7 Broken Streams and Unreliable Tool Calls",
+   "href": "text/chunk39.xhtml#b10p0159",
+   "words": 280,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 28 Troubleshooting Across Protocol Layers",
+   "section": "28.8 Separating Network Failures from Application Failures",
+   "href": "text/chunk39.xhtml#b10p0166",
+   "words": 284,
+   "imgs": 1,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 29 Using AI to Understand and Operate Networks",
+   "section": "29.1 Explaining Packet Captures and Logs",
+   "href": "text/chunk40.xhtml#b10p0177",
+   "words": 352,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 6
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 29 Using AI to Understand and Operate Networks",
+   "section": "29.2 Generating Diagnostic Queries and Scripts",
+   "href": "text/chunk40.xhtml#b10p0185",
+   "words": 368,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 6
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 29 Using AI to Understand and Operate Networks",
+   "section": "29.3 Correlating Symptoms Across Data Sources",
+   "href": "text/chunk40.xhtml#b10p0196",
+   "words": 297,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 29 Using AI to Understand and Operate Networks",
+   "section": "29.4 Checking AI Explanations Against Evidence",
+   "href": "text/chunk40.xhtml#b10p0203",
+   "words": 381,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 6
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 29 Using AI to Understand and Operate Networks",
+   "section": "29.5 Protecting Credentials and Captured Data",
+   "href": "text/chunk40.xhtml#b10p0214",
+   "words": 263,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 5
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 29 Using AI to Understand and Operate Networks",
+   "section": "29.6 Reviewing Configuration Changes and Automation",
+   "href": "text/chunk40.xhtml#b10p0221",
+   "words": 368,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 6
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 29 Using AI to Understand and Operate Networks",
+   "section": "29.7 A Worked Investigation from Symptom to Verified Cause",
+   "href": "text/chunk40.xhtml#b10p0232",
+   "words": 941,
+   "imgs": 0,
+   "tables": 1,
+   "paras": 15
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 29 Using AI to Understand and Operate Networks",
+   "section": "Questions for Review and Practice",
+   "href": "text/chunk40.xhtml#b10p0257",
+   "words": 275,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 20
+  },
+  {
+   "part": "Part VIII Observation and Troubleshooting",
+   "chapter": "Chapter 29 Using AI to Understand and Operate Networks",
+   "section": "References and Further Reading",
+   "href": "text/chunk40.xhtml#b10p0281",
+   "words": 429,
+   "imgs": 0,
+   "tables": 0,
+   "paras": 39
+  }
+ ],
+ "intros": {
+  "Chapter 1 An AI Conversation Across the Network": {
+   "words": 128,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 2 Layers Packets and Protocols": {
+   "words": 110,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 3 Performance Reliability and Scale": {
+   "words": 94,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 4 Ethernet and Switched Networks": {
+   "words": 102,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 5 Wireless LANs and Access": {
+   "words": 105,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 6 Access Networks and Wide Area Connectivity": {
+   "words": 85,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 7 IPv4 and IPv6": {
+   "words": 100,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 8 Local Discovery and Host Configuration": {
+   "words": 99,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 9 Routing Within and Between Networks": {
+   "words": 87,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 10 DNS and Service Discovery": {
+   "words": 101,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 11 Time and Supporting Network Services": {
+   "words": 85,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 12 UDP and TCP": {
+   "words": 107,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 13 QUIC and Modern Transport": {
+   "words": 98,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 14 HTTP and Web Communication": {
+   "words": 69,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 15 APIs RPC and Streaming": {
+   "words": 88,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 16 Messaging and Connected Devices": {
+   "words": 85,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 17 Real Time Voice and Video": {
+   "words": 88,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 18 Email File Access and Directory Services": {
+   "words": 83,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 19 TLS and Public Key Infrastructure": {
+   "words": 91,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 20 Identity Authorization and Network Access": {
+   "words": 96,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 21 VPNs Firewalls and Network Boundaries": {
+   "words": 94,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 22 Virtual Networks and Network Overlays": {
+   "words": 74,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 23 Cloud Services and Container Connectivity": {
+   "words": 58,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 24 Delivering AI Applications over Networks": {
+   "words": 62,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 25 Tool and Agent Communication": {
+   "words": 64,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 26 AI Training and Inference Infrastructure": {
+   "words": 71,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 27 Seeing What the Network Is Doing": {
+   "words": 58,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 28 Troubleshooting Across Protocol Layers": {
+   "words": 51,
+   "imgs": 0,
+   "tables": 0
+  },
+  "Chapter 29 Using AI to Understand and Operate Networks": {
+   "words": 65,
+   "imgs": 0,
+   "tables": 0
+  }
+ }
+}

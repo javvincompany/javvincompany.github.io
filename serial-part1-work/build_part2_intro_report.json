@@ -1,0 +1,50 @@
+{
+ "zh": {
+  "file": "/home/hatch/workspace/website/articles-src/zh-power-of-desire-part-2-introduction.html",
+  "paras": 13,
+  "figures": 3,
+  "captions": [
+   [
+    "1",
+    "图II-1　过去一万多年世界人口的发展趋势。横轴为年份，纵轴为世界人口数，采用对数标尺。",
+    "note"
+   ],
+   [
+    "2",
+    "图II-2　过去一万多年“生存温饱”类重大科技成就的累计趋势。",
+    "note"
+   ],
+   [
+    "3",
+    "图II-3　若干历史时点各地区“生存温饱”类重大科技成就的累计数量。",
+    "note"
+   ]
+  ],
+  "p_chars": 1525,
+  "p_words": 21
+ },
+ "en": {
+  "file": "/home/hatch/workspace/website/articles-src/en-power-of-desire-part-2-introduction.html",
+  "paras": 13,
+  "figures": 3,
+  "captions": [
+   [
+    "1",
+    "Figure II-1. World population over more than ten thousand ye",
+    "note"
+   ],
+   [
+    "2",
+    "Figure II-2. Cumulative major scientific and technological a",
+    "note"
+   ],
+   [
+    "3",
+    "Figure II-3. Cumulative major achievements in Subsistence by",
+    "note"
+   ]
+  ],
+  "p_chars": 5753,
+  "p_words": 817
+ }
+}

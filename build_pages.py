@@ -546,6 +546,10 @@ ARTICLES = {
          'Jielin Dong',
          'Silk technology spread west: from Zhang Qian and silk in Rome to silkworm eggs carried into Byzantium and Italy’s silk cities — The Power of Desire, Chapter 4.',
          'Jielin Dong', 'silk technology spread west, The Power of Desire, Jielin Dong, Silk Road, Zhang Qian, sericulture, Justinian, Procopius, history of innovation'),
+        ('power-of-desire-industrial-espionage-and-the-rise-of-british-textiles', 'Industrial Espionage: Industrial Espionage and the Rise of British Textiles',
+         'Jielin Dong',
+         'Industrial espionage: John Lombe stole silk-machinery secrets in Italy; the flying shuttle and Jacquard loom followed — The Power of Desire, Ch. 4.',
+         'Jielin Dong', 'industrial espionage, The Power of Desire, Jielin Dong, John Lombe, British textiles, flying shuttle, spinning jenny, Jacquard loom, history of innovation'),
     ],
     'zh': [
         ('tsung-dao-lee-at-100', '李政道百年：求索科学，跨域起舞',
@@ -664,6 +668,10 @@ ARTICLES = {
          '董洁林',
          '丝绸西传：从张骞通西域、丝绸卖到罗马，到6世纪僧人带蚕卵进东罗马、意大利成为丝织中心——《欲望的力量》第四章。',
          '董洁林', '丝绸西传, 欲望的力量, 董洁林, 丝绸之路, 张骞, 养蚕, 查士丁尼, 普罗柯比, 科技创新简史'),
+        ('power-of-desire-industrial-espionage-and-the-rise-of-british-textiles', '商业间谍：商业间谍撬动现代英国纺织工业',
+         '董洁林',
+         '商业间谍：约翰·洛姆潜入意大利偷师丝线加工机械，飞梭、珍妮机与雅卡尔提花装置接连登场——《欲望的力量》第四章。',
+         '董洁林', '商业间谍, 欲望的力量, 董洁林, 约翰·洛姆, 英国纺织工业, 飞梭, 珍妮机, 雅卡尔提花机, 科技创新简史'),
     ],
 }
 

@@ -1,0 +1,62 @@
+{
+ "zh-1": {
+  "file": "/home/hatch/workspace/website/articles-src/zh-power-of-desire-human-needs-and-the-dynamics-of-innovation.html",
+  "paras": 16,
+  "figures": 1,
+  "title": "需求创新动力学：人类需求与科技创新的动力"
+ },
+ "zh-2": {
+  "file": "/home/hatch/workspace/website/articles-src/zh-power-of-desire-six-categories-of-scientific-and-technological-value.html",
+  "paras": 16,
+  "figures": 2,
+  "title": "科技六类价值：从需求看科技的六类价值"
+ },
+ "zh-3": {
+  "file": "/home/hatch/workspace/website/articles-src/zh-power-of-desire-ten-thousand-years-at-the-scientific-and-technological-frontier.html",
+  "paras": 13,
+  "figures": 4,
+  "title": "万年科技前沿：科技前沿演进的万年趋势"
+ },
+ "zh-4": {
+  "file": "/home/hatch/workspace/website/articles-src/zh-power-of-desire-three-great-scientific-and-technological-revolutions.html",
+  "paras": 10,
+  "figures": 0,
+  "title": "三次科技革命：人类的三次科技大革命"
+ },
+ "zh-5": {
+  "file": "/home/hatch/workspace/website/articles-src/zh-power-of-desire-population-size-and-scientific-and-technological-innovation.html",
+  "paras": 41,
+  "figures": 3,
+  "title": "人口与科技创新：人口规模与科技创新"
+ },
+ "en-1": {
+  "file": "/home/hatch/workspace/website/articles-src/en-power-of-desire-human-needs-and-the-dynamics-of-innovation.html",
+  "paras": 16,
+  "figures": 1,
+  "title": "Maslow Hierarchy of Needs Innovation"
+ },
+ "en-2": {
+  "file": "/home/hatch/workspace/website/articles-src/en-power-of-desire-six-categories-of-scientific-and-technological-value.html",
+  "paras": 16,
+  "figures": 2,
+  "title": "Six Categories of Technological Value"
+ },
+ "en-3": {
+  "file": "/home/hatch/workspace/website/articles-src/en-power-of-desire-ten-thousand-years-at-the-scientific-and-technological-frontier.html",
+  "paras": 13,
+  "figures": 4,
+  "title": "Ten Thousand Years of Innovation"
+ },
+ "en-4": {
+  "file": "/home/hatch/workspace/website/articles-src/en-power-of-desire-three-great-scientific-and-technological-revolutions.html",
+  "paras": 10,
+  "figures": 0,
+  "title": "Three Great Technological Revolutions"
+ },
+ "en-5": {
+  "file": "/home/hatch/workspace/website/articles-src/en-power-of-desire-population-size-and-scientific-and-technological-innovation.html",
+  "paras": 42,
+  "figures": 3,
+  "title": "Population Size and Technological Innovation"
+ }
+}
