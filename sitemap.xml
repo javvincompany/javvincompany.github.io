@@ -541,6 +541,24 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://javvin.ai/en/articles-power-of-desire-the-mantis-and-the-oriole.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://javvin.ai/zh/articles-power-of-desire-the-mantis-and-the-oriole.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://javvin.ai/en/articles-handbook-ch03-latency-jitter-and-tail-latency.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://javvin.ai/en/for-authors.html</loc>
     <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>

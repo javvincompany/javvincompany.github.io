@@ -550,6 +550,10 @@ ARTICLES = {
          'Jielin Dong',
          'Industrial espionage: John Lombe stole silk-machinery secrets in Italy; the flying shuttle and Jacquard loom followed — The Power of Desire, Ch. 4.',
          'Jielin Dong', 'industrial espionage, The Power of Desire, Jielin Dong, John Lombe, British textiles, flying shuttle, spinning jenny, Jacquard loom, history of innovation'),
+        ('power-of-desire-the-mantis-and-the-oriole', 'Technology Transfer: The Mantis and the Oriole',
+         'Jielin Dong',
+         'Technology transfer: Samuel Slater carried British textile know-how across the Atlantic; sewing machines followed — The Power of Desire, Ch. 4.',
+         'Jielin Dong', 'technology transfer, The Power of Desire, Jielin Dong, Samuel Slater, American textiles, sewing machine, synthetic fibers, history of innovation'),
     ],
     'zh': [
         ('tsung-dao-lee-at-100', '李政道百年：求索科学，跨域起舞',
@@ -672,6 +676,10 @@ ARTICLES = {
          '董洁林',
          '商业间谍：约翰·洛姆潜入意大利偷师丝线加工机械，飞梭、珍妮机与雅卡尔提花装置接连登场——《欲望的力量》第四章。',
          '董洁林', '商业间谍, 欲望的力量, 董洁林, 约翰·洛姆, 英国纺织工业, 飞梭, 珍妮机, 雅卡尔提花机, 科技创新简史'),
+        ('power-of-desire-the-mantis-and-the-oriole', '技术转移：螳螂捕蝉，黄雀在后',
+         '董洁林',
+         '技术转移：斯莱特隐瞒工匠身份赴美，把英国纺织技术带过大西洋，缝纫机与合成纤维随后登场——《欲望的力量》第四章。',
+         '董洁林', '技术转移, 欲望的力量, 董洁林, 斯莱特, 美国纺织工业, 缝纫机, 合成纤维, 科技创新简史'),
     ],
 }
 
