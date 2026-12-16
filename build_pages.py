@@ -554,6 +554,10 @@ ARTICLES = {
          'Jielin Dong',
          'Technology transfer: Samuel Slater carried British textile know-how across the Atlantic; sewing machines followed — The Power of Desire, Ch. 4.',
          'Jielin Dong', 'technology transfer, The Power of Desire, Jielin Dong, Samuel Slater, American textiles, sewing machine, synthetic fibers, history of innovation'),
+        ('power-of-desire-textiles-in-the-homeland-of-silk', 'China Textile Industry: Textiles in the Homeland of Silk',
+         'Jielin Dong',
+         'China textile industry: Han looms, Huang Daopo, machine mills, silk reeling, and transgenic silkworms — The Power of Desire, Ch. 4.',
+         'Jielin Dong', 'China textile industry, The Power of Desire, Jielin Dong, silk, Huang Daopo, cotton textiles, silk reeling, transgenic silkworms, history of innovation'),
     ],
     'zh': [
         ('tsung-dao-lee-at-100', '李政道百年：求索科学，跨域起舞',
@@ -680,6 +684,10 @@ ARTICLES = {
          '董洁林',
          '技术转移：斯莱特隐瞒工匠身份赴美，把英国纺织技术带过大西洋，缝纫机与合成纤维随后登场——《欲望的力量》第四章。',
          '董洁林', '技术转移, 欲望的力量, 董洁林, 斯莱特, 美国纺织工业, 缝纫机, 合成纤维, 科技创新简史'),
+        ('power-of-desire-textiles-in-the-homeland-of-silk', '中国纺织业：丝绸故乡的纺织业',
+         '董洁林',
+         '中国纺织业：从汉代织机、黄道婆与江南棉布，到机器纺织、缫丝车间与转基因蚕——《欲望的力量》第四章。',
+         '董洁林', '中国纺织业, 欲望的力量, 董洁林, 丝绸, 黄道婆, 棉纺织, 缫丝, 转基因蚕, 科技创新简史'),
     ],
 }
 

@@ -198,8 +198,8 @@
     "chapter_en": "Chapter 3 Performance Reliability and Scale",
     "slug": "handbook-ch03-loss-reordering-and-retransmission",
     "en": "Loss Reordering and Retransmission",
-    "published": false,
-    "href": null,
+    "published": true,
+    "href": "articles-handbook-ch03-loss-reordering-and-retransmission.html",
     "kind": "section",
     "words": 268
   },
