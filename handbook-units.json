@@ -210,8 +210,8 @@
     "chapter_en": "Chapter 3 Performance Reliability and Scale",
     "slug": "handbook-ch03-queues-buffers-and-congestion",
     "en": "Queues Buffers and Congestion",
-    "published": false,
-    "href": null,
+    "published": true,
+    "href": "articles-handbook-ch03-queues-buffers-and-congestion.html",
     "kind": "section",
     "words": 313
   },

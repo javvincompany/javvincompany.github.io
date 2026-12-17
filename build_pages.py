@@ -558,6 +558,10 @@ ARTICLES = {
          'Jielin Dong',
          'China textile industry: Han looms, Huang Daopo, machine mills, silk reeling, and transgenic silkworms — The Power of Desire, Ch. 4.',
          'Jielin Dong', 'China textile industry, The Power of Desire, Jielin Dong, silk, Huang Daopo, cotton textiles, silk reeling, transgenic silkworms, history of innovation'),
+        ('power-of-desire-part-3-introduction', 'Security and Health Innovation: Introduction',
+         'Jielin Dong',
+         'Security and health innovation: medicine, architecture, and military technology in two great waves — The Power of Desire, Part III.',
+         'Jielin Dong', 'security and health innovation, The Power of Desire, Jielin Dong, history of innovation, security and health, traditional medicine, modern medicine, architecture, military technology'),
     ],
     'zh': [
         ('tsung-dao-lee-at-100', '李政道百年：求索科学，跨域起舞',
@@ -688,6 +692,10 @@ ARTICLES = {
          '董洁林',
          '中国纺织业：从汉代织机、黄道婆与江南棉布，到机器纺织、缫丝车间与转基因蚕——《欲望的力量》第四章。',
          '董洁林', '中国纺织业, 欲望的力量, 董洁林, 丝绸, 黄道婆, 棉纺织, 缫丝, 转基因蚕, 科技创新简史'),
+        ('power-of-desire-part-3-introduction', '安全与健康创新：刚需篇导言',
+         '董洁林',
+         '安全与健康创新：人人都希望健康长寿、平安多福，疾病、战乱与事故却长期威胁寿命。从各地传统医学、石砌建筑与冷兵器构成的传统体系，到18世纪以后现代医学、建筑工程与武器技术相继突破，安全健康类重大科技成就经历两波较快增长，中国曾长期领先，欧洲与美国随后赶上——《欲望的力量》第三编导言。',
+         '董洁林', '安全与健康创新, 欲望的力量, 董洁林, 科技创新史, 安全与健康, 传统医学, 现代医学, 建筑, 军事技术'),
     ],
 }
 
