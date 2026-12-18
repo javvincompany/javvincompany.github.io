@@ -562,6 +562,14 @@ ARTICLES = {
          'Jielin Dong',
          'Security and health innovation: medicine, architecture, and military technology in two great waves — The Power of Desire, Part III.',
          'Jielin Dong', 'security and health innovation, The Power of Desire, Jielin Dong, history of innovation, security and health, traditional medicine, modern medicine, architecture, military technology'),
+        ('power-of-desire-early-practical-healing-and-ritual-medicine', 'Ritual Medicine: Early Practical Healing and Ritual Medicine',
+         'Jielin Dong',
+         'Ritual medicine: spirit healing, practical remedies, Mesopotamian physicians, Hammurabi, and Egyptian papyri — The Power of Desire, Ch. 5.',
+         'Jielin Dong', 'ritual medicine, The Power of Desire, Jielin Dong, early medicine, Mesopotamian medicine, Code of Hammurabi, Egyptian medicine, medical papyri, history of innovation'),
+        ('handbook-ch03-connection-setup-and-multiplexing', 'Connection Setup and Multiplexing',
+         'Jielin Dong',
+         'Connection setup and multiplexing: setup round trips, connection pools, head-of-line blocking, and bandwidth-delay product — Network Protocols Handbook, Ch. 3.',
+         'Jielin Dong', 'connection setup and multiplexing, Network Protocols Handbook, Jielin Dong, connection reuse, connection pool, multiplexing, head-of-line blocking, bandwidth-delay product, fifth edition'),
     ],
     'zh': [
         ('tsung-dao-lee-at-100', '李政道百年：求索科学，跨域起舞',
@@ -696,6 +704,10 @@ ARTICLES = {
          '董洁林',
          '安全与健康创新：人人都希望健康长寿、平安多福，疾病、战乱与事故却长期威胁寿命。从各地传统医学、石砌建筑与冷兵器构成的传统体系，到18世纪以后现代医学、建筑工程与武器技术相继突破，安全健康类重大科技成就经历两波较快增长，中国曾长期领先，欧洲与美国随后赶上——《欲望的力量》第三编导言。',
          '董洁林', '安全与健康创新, 欲望的力量, 董洁林, 科技创新史, 安全与健康, 传统医学, 现代医学, 建筑, 军事技术'),
+        ('power-of-desire-early-practical-healing-and-ritual-medicine', '巫医：远古经验医学和巫医',
+         '董洁林',
+         '巫医：从驱灵仪式、经验药物与安慰效应，到两河流域医者、《汉谟拉比法典》与古埃及纸莎草医书——《欲望的力量》第五章。',
+         '董洁林', '巫医, 欲望的力量, 董洁林, 经验医学, 两河流域医学, 汉谟拉比法典, 古埃及医学, 纸莎草医书, 科技创新简史'),
     ],
 }
 
@@ -931,6 +943,8 @@ def art_cards(lang):
     zh = (lang == 'zh')
     items = []
     for slug, title, byline, guide, _a, _k in ARTICLES[lang]:
+        if slug.startswith(('handbook-ch', 'handbook-part')):
+            continue  # handbook serial units stay out of the Articles list
         more = '阅读全文 →' if zh else 'Read the full article →'
         items.append('<a class="art-card" href="articles-%s.html"><h3>%s</h3>'
                      '<p class="byline">%s</p><p class="art-guide">%s</p>'
