@@ -1416,7 +1416,7 @@ def build(lang, out_dir):
                    '</div>\n</section>')
     # book-info layout (byline / price+buy+sample / spec line / tagline) is canonical in the source pages
     bodies = {
-        'home': home_hero(lang) + '\n' + trust_strip(lang) + '\n' + home_products(lang) + '\n' + home_serials(lang) + '\n' + home_themes(lang) + '\n' + home_featured(lang) + '\n' + home_author(lang) + '\n' + footer(home),
+        'home': home_hero(lang) + '\n' + trust_strip(lang) + '\n' + home_products(lang) + '\n' + home_serials(lang) + '\n' + footer(home),
         'books': books_index(lang) + footer(home),
         'posters': section(get_page('posters.html', zh), 'posters') + '\n' + footer(home),
         'articles': articles_index(lang) + '\n' + footer(home),
