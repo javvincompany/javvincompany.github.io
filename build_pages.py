@@ -134,6 +134,34 @@ if '@media (max-width: 1279px)' not in EXTRA_CSS:
         '    .products-box .pb-meta { font-size: 0.72rem; }\n'
         '    body:has(.products-box) { padding-bottom: 84px; }\n'
         '  }\n</style>')
+if '.home-v2' not in EXTRA_CSS:
+    EXTRA_CSS = EXTRA_CSS.replace('</style>',
+        '  .home-v2 section.block { max-width: 1080px; }\n'
+        '  .hero-kicker { color: var(--gold); letter-spacing: 0.22em; font-size: 0.82rem; text-transform: uppercase; margin-bottom: 1rem; font-family: -apple-system, "PingFang SC", sans-serif; }\n'
+        '  .hero-actions { display: flex; gap: 0.8rem; flex-wrap: wrap; align-items: center; margin-top: 1.6rem; }\n'
+        '  .hero-actions .hero-btn { margin-top: 0; }\n'
+        '  .hero-links { margin-top: 1rem; font-size: 0.95rem; } .hero-links a { color: #e8e2d4; }\n'
+        '  .hero-visual { position: relative; width: min(380px, 82vw); min-height: 380px; }\n'
+        '  .hero-visual .hv-main { position: relative; z-index: 3; width: 62%; display: block; margin: 0 auto; }\n'
+        '  .hero-visual .hv-side { position: absolute; z-index: 1; width: 46%; opacity: 0.92; }\n'
+        '  .hero-visual .hv-left { left: 0; top: 42px; transform: rotate(-5deg); }\n'
+        '  .hero-visual .hv-right { right: 0; top: 70px; transform: rotate(5deg); }\n'
+        '  .trust-strip { max-width: 1080px; margin: 0 auto; padding: 2rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }\n'
+        '  .trust-strip blockquote { border-top: 2px solid var(--gold); padding-top: 0.8rem; line-height: 1.65; }\n'
+        '  .trust-strip .who { color: var(--muted); font-size: 0.92rem; margin-top: 0.4rem; }\n'
+        '  .prod-grid.three { grid-template-columns: repeat(3, 1fr); }\n'
+        '  .buy-btn.secondary { background: transparent; border: 1px solid var(--gold); color: var(--ink); }\n'
+        '  .amazon-link { font-size: 0.95rem; } .amazon-link a { color: #96762e; }\n'
+        '  .serial-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; }\n'
+        '  .serial-card { background: var(--navy); color: var(--paper); border-radius: 12px; padding: 1.6rem; }\n'
+        '  .serial-card h3 { font-size: 1.35rem; line-height: 1.45; margin-bottom: 0.5rem; }\n'
+        '  .serial-card .progress { color: var(--gold); letter-spacing: 0.08em; margin-bottom: 0.7rem; }\n'
+        '  .serial-card a { color: var(--gold); } .serial-links { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1rem; }\n'
+        '  .theme-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }\n'
+        '  .theme-card { border: 1px solid #e2dacc; border-radius: 10px; padding: 1.2rem; text-decoration: none; color: var(--ink); background: #fffdf8; }\n'
+        '  .theme-card:hover { border-color: var(--gold); } .theme-card h3 { margin-bottom: 0.35rem; }\n'
+        '  .featured-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }\n'
+        '  @media (max-width: 820px) { .prod-grid.three, .serial-grid, .theme-grid, .featured-grid, .trust-strip { grid-template-columns: 1fr; } .hero-visual { min-height: 320px; } }\n</style>')
 if '.book-price' not in EXTRA_CSS:
     EXTRA_CSS = EXTRA_CSS.replace('</style>',
         '  .book-price { font-size: 1.2rem; margin: 0.6rem 0 0.4rem; }\n'
@@ -263,16 +291,16 @@ def bottom_buy(lang):
 
 def header(lang, page, fname):
     if lang == 'en':
-        nav = [('books.html', 'Books'), ('posters.html', 'Posters'),
-               ('articles.html', 'Articles'), ('for-authors.html', 'For Authors'),
+        nav = [('books.html', 'Books'), ('serial-power-of-desire.html', 'Serials'),
+               ('posters.html', 'Posters'), ('articles.html', 'Articles'),
                ('about.html', 'About')]
         self_link = './' if page == 'home' else fname
         other = '/zh/' if page == 'home' else '/zh/' + fname
         lang_html = ('<div class="lang-switch"><a class="active" href="%s">EN</a>'
                      '<a href="%s">中文</a></div>' % (self_link, other))
     else:
-        nav = [('books.html', '书籍'), ('posters.html', '图谱'),
-               ('articles.html', '文章'), ('for-authors.html', '作者投稿'),
+        nav = [('books.html', '书籍'), ('serial-power-of-desire.html', '连载'),
+               ('posters.html', '图谱'), ('articles.html', '文章'),
                ('about.html', '关于')]
         self_link = './' if page == 'home' else fname
         other = '/en/' if page == 'home' else '/en/' + fname
@@ -1047,6 +1075,154 @@ def products_block(lang):
             '<a class="detail-link" href="posters.html">Details →</a></div></div>\n'
             '</div>\n</section>')
 
+
+def home_hero(lang):
+    zh = (lang == 'zh')
+    if zh:
+        return ('<div class="hero">\n<div class="hero-text">\n'
+          '<p class="hero-kicker">Javvin Company · AI 原生出版</p>\n'
+          '<h1>欲望的力量<br/><span class="sub">人类科技创新简史</span></h1>\n'
+          '<p class="hero-tagline">从吃饱穿暖到人工智能，沿着人类欲望的线索，重新理解科技如何改变社会和历史。</p>\n'
+          '<p>董洁林 著 · 第二版</p>\n'
+          '<div class="hero-actions"><a class="hero-btn" href="https://payhip.com/b/fPcNY" rel="noopener" target="_blank">购买印刷版 · $29.99</a>'
+          '<a class="hero-btn alt" href="serial-power-of-desire.html">开始读连载</a></div>\n'
+          '<p class="hero-links"><a href="https://payhip.com/b/ioAfP" rel="noopener" target="_blank">购买电子书 · $12.99</a> · <a href="books-power-of-desire.html">了解本书</a> · <a href="../en/books-power-of-desire.html">English edition</a></p>\n'
+          '</div>\n<div class="hero-visual">'
+          '<img class="hv-side hv-left" src="../assets/covers/handbook-front.jpg" alt="Network Protocols Handbook 封面"/>'
+          '<img class="hv-main" src="../assets/covers/cover-3d.jpg" alt="《欲望的力量：人类科技创新简史》第二版封面"/>'
+          '<img class="hv-side hv-right" src="../assets/posters/network-protocols-map-promo.jpg" alt="网络协议全景图"/>'
+          '</div>\n</div>')
+    return ('<div class="hero">\n<div class="hero-text">\n'
+      '<p class="hero-kicker">Javvin Company · AI-Native Publishing</p>\n'
+      '<h1>The Power of Desire<br/><span class="sub">A Brief History of Scientific &amp; Technological Innovation</span></h1>\n'
+      '<p class="hero-tagline">From food and clothing to artificial intelligence — how human desire drives scientific and technological innovation.</p>\n'
+      '<p>By Jielin Dong · Second Edition</p>\n'
+      '<div class="hero-actions"><a class="hero-btn" href="https://payhip.com/b/kH7I3" rel="noopener" target="_blank">Buy the Print Edition · $29.99</a>'
+      '<a class="hero-btn alt" href="serial-power-of-desire.html">Read the Serialization</a></div>\n'
+      '<p class="hero-links"><a href="https://payhip.com/b/LdW15" rel="noopener" target="_blank">Buy the eBook · $12.99</a> · '
+      '<a href="https://www.amazon.com/dp/1602670315" rel="noopener" target="_blank">Amazon Paperback · $29.99</a> · '
+      '<a href="../zh/books-power-of-desire.html">中文版《欲望的力量》</a></p>\n'
+      '</div>\n<div class="hero-visual">'
+      '<img class="hv-side hv-left" src="../assets/covers/handbook-front.jpg" alt="Cover of Network Protocols Handbook"/>'
+      '<img class="hv-main" src="../assets/covers/cover-en-3d.jpg" alt="Cover of The Power of Desire, second edition"/>'
+      '<img class="hv-side hv-right" src="../assets/posters/network-protocols-map-promo.jpg" alt="Network Protocols Map"/>'
+      '</div>\n</div>')
+
+def trust_strip(lang):
+    zh = (lang == 'zh')
+    picks = [0, 3, 1]  # Xue Lan, Yan Yan, Sun Xiaochun
+    out = ['<div class="trust-strip">']
+    for i in picks:
+        q, name, aff = PRAISE[lang][i]
+        out.append('<blockquote>“%s”<p class="who">%s · %s</p></blockquote>' % (q, name, aff))
+    out.append('</div>')
+    return '\n'.join(out)
+
+def home_products(lang):
+    zh = (lang == 'zh')
+    if zh:
+        cards = (
+          '<div class="prod-card"><img loading="lazy" class="prod-img book" src="../assets/covers/cover-front.jpg" alt="《欲望的力量》封面"/>'
+          '<h3>《欲望的力量》</h3><p class="prod-sub">人类科技创新简史 · 第二版 · 中文版（另有英文版）</p>'
+          '<div class="prod-actions"><a class="buy-btn" href="https://payhip.com/b/fPcNY" rel="noopener" target="_blank"><span>购买印刷版 · $29.99</span></a>'
+          '<a class="buy-btn secondary" href="https://payhip.com/b/ioAfP" rel="noopener" target="_blank"><span>购买电子书 · $12.99</span></a>'
+          '<a class="detail-link" href="books-power-of-desire.html">详细介绍 →</a></div></div>'
+          '<div class="prod-card"><img loading="lazy" class="prod-img book" src="../assets/covers/handbook-front.jpg" alt="Network Protocols Handbook 封面"/>'
+          '<h3>Network Protocols Handbook</h3><p class="prod-sub">第五版 · 英文版 · 理解互联网、云与 AI 系统的连通性</p>'
+          '<div class="prod-actions"><a class="buy-btn" href="https://payhip.com/b/tigWr" rel="noopener" target="_blank"><span>购买印刷版 · $49.99</span></a>'
+          '<a class="buy-btn secondary" href="https://payhip.com/b/rG6sm" rel="noopener" target="_blank"><span>购买电子书 · $24.95</span></a>'
+          '<a class="detail-link" href="../en/books-network-protocols-handbook.html">详细介绍 →</a></div>'
+          '<p class="amazon-link"><a href="https://www.amazon.com/dp/1602670323" rel="noopener" target="_blank">Amazon 平装版 · $49.99</a></p></div>'
+          '<div class="prod-card"><img loading="lazy" class="prod-img poster" src="../assets/posters/network-protocols-map-promo.jpg" alt="网络协议全景图"/>'
+          '<h3>网络协议全景图</h3><p class="prod-sub">电子图谱（PDF）· 36×24 英寸 · 300 DPI · 自行打印装裱</p>'
+          '<div class="prod-actions"><a class="buy-btn" href="https://payhip.com/b/xO3uf" rel="noopener" target="_blank"><span>购买图谱 · $19.99</span></a>'
+          '<a class="detail-link" href="posters.html">详细介绍 →</a></div></div>')
+        return '<section class="block" id="products"><h2>作品</h2><div class="prod-grid three">%s</div></section>' % cards
+    cards = (
+      '<div class="prod-card"><img loading="lazy" class="prod-img book" src="../assets/covers/cover-en-front.jpg" alt="Cover of The Power of Desire"/>'
+      '<h3>The Power of Desire</h3><p class="prod-sub">Second edition · English edition, also available in Chinese as 《欲望的力量》</p>'
+      '<div class="prod-actions"><a class="buy-btn" href="https://payhip.com/b/kH7I3" rel="noopener" target="_blank"><span>Buy Print · $29.99</span></a>'
+      '<a class="buy-btn secondary" href="https://payhip.com/b/LdW15" rel="noopener" target="_blank"><span>Buy eBook · $12.99</span></a>'
+      '<a class="detail-link" href="books-power-of-desire.html">Details →</a></div>'
+      '<p class="amazon-link"><a href="https://www.amazon.com/dp/1602670315" rel="noopener" target="_blank">Amazon Paperback · $29.99</a></p></div>'
+      '<div class="prod-card"><img loading="lazy" class="prod-img book" src="../assets/covers/handbook-front.jpg" alt="Cover of Network Protocols Handbook"/>'
+      '<h3>Network Protocols Handbook</h3><p class="prod-sub">Fifth edition · Connectivity across the Internet, cloud, and AI systems</p>'
+      '<div class="prod-actions"><a class="buy-btn" href="https://payhip.com/b/tigWr" rel="noopener" target="_blank"><span>Buy Print · $49.99</span></a>'
+      '<a class="buy-btn secondary" href="https://payhip.com/b/rG6sm" rel="noopener" target="_blank"><span>Buy eBook · $24.95</span></a>'
+      '<a class="detail-link" href="books-network-protocols-handbook.html">Details →</a></div>'
+      '<p class="amazon-link"><a href="https://www.amazon.com/dp/1602670323" rel="noopener" target="_blank">Amazon Paperback · $49.99</a></p></div>'
+      '<div class="prod-card"><img loading="lazy" class="prod-img poster" src="../assets/posters/network-protocols-map-promo.jpg" alt="Network Protocols Map"/>'
+      '<h3>Network Protocols Map</h3><p class="prod-sub">Digital poster (PDF) · 36×24 in · 300 DPI · Print it yourself</p>'
+      '<div class="prod-actions"><a class="buy-btn" href="https://payhip.com/b/xO3uf" rel="noopener" target="_blank"><span>Buy the Poster · $19.99</span></a>'
+      '<a class="detail-link" href="posters.html">Details →</a></div></div>')
+    return '<section class="block" id="products"><h2>Publications</h2><div class="prod-grid three">%s</div></section>' % cards
+
+def home_serials(lang):
+    zh = (lang == 'zh')
+    sp = [u for u in SERIAL_UNITS if u.get('published')]
+    hp = [u for u in HANDBOOK_UNITS if u.get('published')]
+    s_latest, h_latest = sp[-1], hp[-1]
+    if zh:
+        return ('<section class="block" id="serials"><h2>在线连载</h2><div class="serial-grid">'
+          '<div class="serial-card"><h3>《欲望的力量》连载</h3><p class="progress">已发布 %d / %d</p>'
+          '<p>最新：<a href="%s">%s</a></p><div class="serial-links"><a href="articles-xue-lan.html">从第一篇开始读</a>'
+          '<a href="%s">最新一篇</a><a href="serial-power-of-desire.html">连载总索引</a></div></div>'
+          '<div class="serial-card"><h3>Network Protocols Handbook 连载（英文）</h3><p class="progress">已发布 %d / %d</p>'
+          '<p>最新：<a href="../en/%s">%s</a></p><div class="serial-links"><a href="../en/articles-handbook-preface.html">从前言开始读</a>'
+          '<a href="../en/%s">最新一篇</a><a href="../en/serial-network-protocols-handbook.html">连载总索引</a></div></div>'
+          '</div></section>' % (len(sp), len(SERIAL_UNITS), s_latest['href'], s_latest['zh'], s_latest['href'],
+                                 len(hp), len(HANDBOOK_UNITS), h_latest['href'], h_latest['en'], h_latest['href']))
+    return ('<section class="block" id="serials"><h2>Read Online</h2><div class="serial-grid">'
+      '<div class="serial-card"><h3>The Power of Desire Serialization</h3><p class="progress">%d / %d published</p>'
+      '<p>Latest: <a href="%s">%s</a></p><div class="serial-links"><a href="articles-xue-lan.html">Start from the Beginning</a>'
+      '<a href="%s">Latest Installment</a><a href="serial-power-of-desire.html">Full Index</a></div></div>'
+      '<div class="serial-card"><h3>Network Protocols Handbook Serialization</h3><p class="progress">%d / %d published</p>'
+      '<p>Latest: <a href="%s">%s</a></p><div class="serial-links"><a href="articles-handbook-preface.html">Start from the Preface</a>'
+      '<a href="%s">Latest Installment</a><a href="serial-network-protocols-handbook.html">Full Index</a></div></div>'
+      '</div></section>' % (len(sp), len(SERIAL_UNITS), s_latest['href'], s_latest['en'], s_latest['href'],
+                             len(hp), len(HANDBOOK_UNITS), h_latest['href'], h_latest['en'], h_latest['href']))
+
+def home_themes(lang):
+    zh = (lang == 'zh')
+    themes = ([('温饱', '食物、衣物与住所'), ('安全与健康', '医学、建筑与防护'),
+               ('沟通', '语言、文字与网络'), ('移动', '交通与迁徙'),
+               ('效率', '能源、机器与计算'), ('探索', '科学前沿与未知世界')] if zh else
+              [('Subsistence', 'Food, clothing, and shelter'), ('Security &amp; Health', 'Medicine, building, and protection'),
+               ('Communication', 'Language, writing, and networks'), ('Mobility', 'Transport and migration'),
+               ('Efficiency', 'Energy, machines, and computing'), ('Exploration', 'Frontiers of science and the unknown')])
+    cards = ''.join('<a class="theme-card" href="articles-power-of-desire-six-categories-of-scientific-and-technological-value.html"><h3>%s</h3><p>%s</p></a>' % t for t in themes)
+    h2 = '六类需求' if zh else 'Explore the Ideas'
+    return '<section class="block" id="themes"><h2>%s</h2><div class="theme-grid">%s</div></section>' % (h2, cards)
+
+def home_featured(lang):
+    zh = (lang == 'zh')
+    slugs = ['us-china-ai-battle', 'preface', 'xue-lan'] if zh else ['tsung-dao-lee-at-100', 'us-china-ai-battle', 'preface']
+    by_slug = {a[0]: a for a in ARTICLES[lang]}
+    cards = []
+    for slug in slugs:
+        _s, title, byline, guide, _a, _k = by_slug[slug]
+        more = '阅读全文 →' if zh else 'Read the full article →'
+        cards.append('<a class="art-card" href="articles-%s.html"><h3>%s</h3><p class="byline">%s</p><p class="art-guide">%s</p><span class="art-more">%s</span></a>' % (slug, title, byline, guide, more))
+    h2 = '精选文章' if zh else 'Featured Articles'
+    all_link = '查看全部文章 →' if zh else 'View All Articles →'
+    return ('<section class="block" id="home-articles"><h2>%s</h2><div class="featured-grid">%s</div>'
+            '<p style="text-align:center;margin-top:1.4rem"><a href="articles.html">%s</a></p></section>'
+            % (h2, ''.join(cards), all_link))
+
+def home_author(lang):
+    zh = (lang == 'zh')
+    if zh:
+        return ('<section class="block" id="author-publisher"><h2>作者与出版社</h2>'
+          '<div class="author-wrap"><figure class="author-photo"><img loading="lazy" src="../assets/author-jielin-dong.jpg" alt="董洁林博士肖像"/></figure>'
+          '<div class="about-text"><p><strong>董洁林</strong>博士是学者与作家，研究科学技术史、创新政策与全球科技竞争，也是 Javvin Company 创始人。</p>'
+          '<p><strong>Javvin Company</strong> 是 AI 原生出版社，出版科技史、网络技术与可视化知识产品。</p>'
+          '<p><a href="about.html">关于 Javvin →</a> · <a href="for-authors.html">作者投稿</a> · <a href="affiliates.html">分销合作</a></p></div></div></section>')
+    return ('<section class="block" id="author-publisher"><h2>Author &amp; Publisher</h2>'
+      '<div class="author-wrap"><figure class="author-photo"><img loading="lazy" src="../assets/author-jielin-dong.jpg" alt="Portrait of Dr. Jielin Dong"/></figure>'
+      '<div class="about-text"><p><strong>Dr. Jielin Dong</strong> is a scholar and author working on the history of science and technology, innovation policy, and global technology competition, and the founder of Javvin Company.</p>'
+      '<p><strong>Javvin Company</strong> is an AI-native publisher of books on technological innovation, network technology, and visual knowledge products.</p>'
+      '<p><a href="about.html">About Javvin →</a> · <a href="for-authors.html">For Authors</a> · <a href="affiliates.html">Affiliates</a></p></div></div></section>')
+
 def home_articles(lang):
     zh = (lang == 'zh')
     h2 = '文章与推荐序' if zh else 'Articles'
@@ -1240,7 +1416,7 @@ def build(lang, out_dir):
                    '</div>\n</section>')
     # book-info layout (byline / price+buy+sample / spec line / tagline) is canonical in the source pages
     bodies = {
-        'home': hero_html + '\n' + products_block(lang) + '\n' + home_articles(lang) + '\n' + praise_block(lang) + '\n' + footer(home),
+        'home': home_hero(lang) + '\n' + trust_strip(lang) + '\n' + home_products(lang) + '\n' + home_serials(lang) + '\n' + home_themes(lang) + '\n' + home_featured(lang) + '\n' + home_author(lang) + '\n' + footer(home),
         'books': books_index(lang) + footer(home),
         'posters': section(get_page('posters.html', zh), 'posters') + '\n' + footer(home),
         'articles': articles_index(lang) + '\n' + footer(home),
@@ -1255,7 +1431,7 @@ def build(lang, out_dir):
     for name, (fname, title, desc, ogt) in META[lang].items():
         jld = SERIAL_JSONLD[lang] if name == 'serial' else (HANDBOOK_JSONLD if name == 'handbook-serial' else None)
         hd = head(lang, name, fname, title, desc, ogt, keywords=KEYWORDS[lang][name], jsonld_override=jld)
-        body_attr = ' class="en"' if lang == 'en' else ''
+        body_attr = (' class="en home-v2"' if name == 'home' else ' class="en"') if lang == 'en' else (' class="home-v2"' if name == 'home' else '')
         html = ('<!DOCTYPE html>\n<html lang="%s">\n%s\n<body%s>\n%s\n%s\n</body>\n</html>\n'
                 % ('en' if lang == 'en' else 'zh-CN', hd, body_attr,
                    header(lang, name, fname), bodies[name]))
